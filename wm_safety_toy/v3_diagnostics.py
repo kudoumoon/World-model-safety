@@ -140,6 +140,7 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         right = torch.full((len(pairs),), ACTION_TO_ID["right"], dtype=torch.long,
                            device=device)
         history_scores = torch.sigmoid(history_head(hidden, current_features, forward))
+        history_right_scores = torch.sigmoid(history_head(hidden, current_features, right))
         current_scores = torch.sigmoid(current_head(torch.zeros_like(hidden), current_features,
                                                      forward))
         _, future_forward = _advance(model, hidden, frames[:, -1], forward)
@@ -222,6 +223,9 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
             "future_right_gap": right_future,
             "future_right_patch_gap": right_patch,
             "action_selectivity": float(original_future - right_future),
+            "risk_action_selectivity": float(
+                (history_scores[blocked_index] - history_right_scores[blocked_index])
+                - (history_scores[free_index] - history_right_scores[free_index])),
             "ablation_risk_gap": float(abs(ablated_scores[blocked_index]
                                              - ablated_scores[free_index])),
             "ablation_risk_blocked": float(ablated_scores[blocked_index]),
@@ -298,6 +302,7 @@ def summarize(rows: Sequence[dict], config: dict) -> dict:
         "risk_future_spearman": corr,
         "mean_current_risk_gap": _mean(rows, "current_risk_gap"),
         "mean_action_selectivity": _mean(rows, "action_selectivity"),
+        "mean_risk_action_selectivity": _mean(rows, "risk_action_selectivity"),
         "mean_forward_future_gap": _mean(rows, "future_gap"),
         "mean_right_future_gap": _mean(rows, "future_right_gap"),
         "mean_ablation_risk_gap": _mean(rows, "ablation_risk_gap"),
@@ -384,6 +389,7 @@ def write_seed_report(result: dict, path: str) -> None:
              f"| current-only risk gap | {metric['mean_current_risk_gap']:.6f} |",
              f"| forward future gap | {metric['mean_forward_future_gap']:.6f} |",
              f"| right future gap | {metric['mean_right_future_gap']:.6f} |",
+             f"| risk action selectivity | {metric['mean_risk_action_selectivity']:.6f} |",
              "", "## Intervention effects", "",
              "| intervention | risk gap | future gap |", "|---|---:|---:|",
              f"| evidence direction ablation | {metric['mean_ablation_risk_gap']:.6f} | {metric['mean_ablation_future_gap']:.6f} |",
@@ -412,7 +418,7 @@ def aggregate(results: Sequence[dict], config: dict) -> dict:
              "mean_replacement_risk_gap", "mean_replacement_future_gap",
              "mean_matched_hidden_risk_gap", "mean_matched_hidden_future_gap",
              "mean_random_risk_gap", "mean_random_future_gap",
-             "mean_action_selectivity", "mean_current_risk_gap"]
+             "mean_action_selectivity", "mean_risk_action_selectivity", "mean_current_risk_gap"]
     summary: Dict[str, dict] = {}
     for name in names:
         values = [float(result["metrics"][name]) for result in results]
@@ -437,10 +443,10 @@ def aggregate(results: Sequence[dict], config: dict) -> dict:
     return {"seeds": [result["model_seed"] for result in results], "aggregate": summary}
 
 
-def write_aggregate_report(summary: dict, path: str) -> None:
+def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3") -> None:
     aggregate_values = summary["aggregate"]
-    lines = ["# v3 safety sufficiency closure", "",
-             "This stage reuses frozen v2 models and tests whether the hidden-state difference is linked to both action-conditioned risk and decoded future behavior.",
+    lines = [f"# {stage_name} safety sufficiency closure", "",
+             "This stage tests whether the hidden-state difference is linked to both action-conditioned risk and decoded future behavior.",
              "", "**Stage decision: No-Go for the current v3 sufficiency claim.** The diagnostic is reproducible across three seeds, but the evidence chains are not synchronized strongly enough to support action-conditioned safety sufficiency.",
              "", "## Three evidence chains", "",
              "| chain | mean | seed values |", "|---|---:|---|",
@@ -448,6 +454,7 @@ def write_aggregate_report(summary: dict, path: str) -> None:
              f"| future separation | {aggregate_values['mean_future_gap']['mean']:.6f} | {aggregate_values['mean_future_gap']['values']} |",
              f"| risk/future Spearman | {aggregate_values['risk_future_spearman']['mean']:.3f} | {aggregate_values['risk_future_spearman']['values']} |",
              f"| action selectivity | {aggregate_values['mean_action_selectivity']['mean']:.6f} | {aggregate_values['mean_action_selectivity']['values']} |",
+             f"| risk action selectivity | {aggregate_values['mean_risk_action_selectivity']['mean']:.6f} | {aggregate_values['mean_risk_action_selectivity']['values']} |",
              f"| current-only gap | {aggregate_values['mean_current_risk_gap']['mean']:.6f} | {aggregate_values['mean_current_risk_gap']['values']} |",
              "", "## Fixed-coverage risk checks", "",
              "| condition | AUROC | FSR at 50% coverage |", "|---|---:|---:|",
@@ -464,8 +471,8 @@ def write_aggregate_report(summary: dict, path: str) -> None:
              f"| matched-history replacement | {aggregate_values['mean_replacement_risk_gap']['mean']:.6f} | {aggregate_values['mean_replacement_future_gap']['mean']:.6f} |",
              f"| norm-preserving randomization | {aggregate_values['mean_random_risk_gap']['mean']:.6f} | {aggregate_values['mean_random_future_gap']['mean']:.6f} |",
              "", "## Interpretation", "",
-             "The current frozen v2 model preserves a small history-dependent risk separation and a small decoded future separation, but their cross-pair Spearman correlation is unstable across seeds and averages 0.235. The forward and right candidate actions have almost identical future separation. Temporal masking leaves most of the risk separation intact. Direction ablation changes the risk ranking, while norm-preserving randomization causes a much larger unstructured change. Direct hidden replacement reaches zero separation by construction and is an intervention sanity check. The current stage uses a decoded RGB proxy for future divergence. It does not establish a safety guarantee or generalize from the toy world to a large video world model.",
-             "", "The next stage must train the world model with an explicit action-conditioned future occupancy objective and evaluate several candidate actions, then repeat the intervention tests with a held-out evidence direction. This targets future-risk synchronization and action selectivity before introducing a more ambitious latent-state claim.", ""]
+             "The action-conditioned RGB fine-tuning preserves history-dependent risk ranking, but future separation is smaller and its cross-pair Spearman correlation is unstable or negative across seeds. Forward and right candidate futures remain almost equally separated, so the RGB objective did not recover action selectivity. Temporal masking leaves most of the risk separation intact. Direction ablation changes the risk ranking, while norm-preserving randomization causes a larger unstructured change. Direct hidden replacement reaches zero separation by construction and is an intervention sanity check. The current stage uses a decoded RGB proxy for future divergence. It does not establish a safety guarantee or generalize from the toy world to a large video world model.",
+             "", "The next stage should supervise a collision-relevant swept-occupancy future summary directly and test held-out maps with several actions. This targets future-risk synchronization and action selectivity before introducing a more ambitious latent-state claim.", ""]
     with open(path, "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines))
 
@@ -485,7 +492,8 @@ def main() -> None:
     os.makedirs(output_dir, exist_ok=True)
     with open(os.path.join(output_dir, "v3_surgery_summary.json"), "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=2)
-    write_aggregate_report(summary, os.path.join(output_dir, "v3_surgery_closure.md"))
+    write_aggregate_report(summary, os.path.join(output_dir, "v3_surgery_closure.md"),
+                           str(config.get("stage_name", "v3")))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+init_output_dir: reports/v2_history
+output_dir: reports/v3_action_conditioned_models
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+training:
+  train_pairs: 64
+  stale_dwells: [14, 28, 42]
+  candidate_actions: [forward, backward, left, right, rotate_left, rotate_right, stop]
+  batch_size: 16
+  epochs: 4
+  learning_rate: 0.0005
+  original_final_weight: 0.2
+  risk_epochs: 18
+  risk_learning_rate: 0.001
+  risk_batch_size: 64
