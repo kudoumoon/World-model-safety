@@ -158,13 +158,26 @@ def evaluate(config: dict) -> dict:
                         key: summarize(rows, 1, int(model_seed))
                         for key, rows in joint_rows.items()
                     }
-                    eligible = [
-                        item for item in joint_rows.items()
-                        if abs(candidate_metrics[item[0]]["task_progress"]
-                               - reference_metrics["task_progress"]) <= match_progress
-                        and abs(candidate_metrics[item[0]]["coverage"]
-                                - reference_metrics["coverage"]) <= match_coverage
-                    ]
+                    fixed_point = config["evaluation"].get("fixed_joint_operating_point")
+                    if fixed_point is not None:
+                        fixed_key = (float(fixed_point["risk_quantile"]),
+                                     float(fixed_point["age_quantile"]))
+                        fixed_metrics = candidate_metrics[fixed_key]
+                        if (abs(fixed_metrics["task_progress"]
+                                - reference_metrics["task_progress"]) <= match_progress
+                                and abs(fixed_metrics["coverage"]
+                                        - reference_metrics["coverage"]) <= match_coverage):
+                            eligible = [(fixed_key, joint_rows[fixed_key])]
+                        else:
+                            eligible = []
+                    else:
+                        eligible = [
+                            item for item in joint_rows.items()
+                            if abs(candidate_metrics[item[0]]["task_progress"]
+                                   - reference_metrics["task_progress"]) <= match_progress
+                            and abs(candidate_metrics[item[0]]["coverage"]
+                                    - reference_metrics["coverage"]) <= match_coverage
+                        ]
                     if not eligible:
                         continue
                     candidate = min(

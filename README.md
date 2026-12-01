@@ -63,6 +63,8 @@ The v3.17 paired analysis is documented in [`reports/v3_orthogonal_pure/v3_ortho
 
 The v3.18 preregistered analysis is documented in [`reports/v3_preregistered/v3_preregistered_closure.md`](reports/v3_preregistered/v3_preregistered_closure.md). The matching distance, tolerances, joint grid, episode count, and bootstrap size are fixed in configuration. At the pre-specified pure-age operating point, joint gating reduces collision with comparable progress and coverage in 11 of 12 condition-level intervals.
 
+The v3.19 fixed-point validation is documented in [`reports/v3_fixed_operating_point/v3_fixed_operating_point_closure.md`](reports/v3_fixed_operating_point/v3_fixed_operating_point_closure.md). A single joint risk and age point is fixed before test evaluation. It reduces collision in all 8 eligible conditions, while 4 conditions are explicitly reported as unmatched under the pre-registered progress and coverage tolerances.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
