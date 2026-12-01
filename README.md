@@ -45,6 +45,8 @@ The v3.9 strict surgery evaluation is documented in [`reports/v3_strict_surgery/
 
 The v3.10 stale-age intervention is included in [`reports/v3_closed_loop_long/v3_closed_loop_report.md`](reports/v3_closed_loop_long/v3_closed_loop_report.md). The age-only and joint risk-plus-age policies calibrate an evidence-age threshold on layout 0, abstain when the candidate sweep is unsupported or stale, and reach zero collision with progress across the tested held-out layouts and paired noise conditions at lower forward coverage.
 
+The v3.11 position-shift evaluation is documented in [`reports/v3_ood_position/v3_ood_position_closure.md`](reports/v3_ood_position/v3_ood_position_closure.md). It moves the decision pose and hidden obstacle together to two held-out positions while preserving paired current RGB observations, then repeats the three-seed and paired-noise evaluation. The safety-ranking signal and future-risk alignment persist on these position-shift layouts, while seed 17 remains a weak-rank case. This is position distribution shift only. Orientation and topology shifts remain open tests.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

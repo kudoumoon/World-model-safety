@@ -93,9 +93,11 @@ class GridWorld:
                     continue
                 if rng.random() < 0.035:
                     grid[y][x] = True
-        current = (18, 18)
-        target = (18, 12)
-        event = (18, 13)
+        offsets = {3: (2, -1), 4: (-2, 1)}
+        offset_x, offset_y = offsets.get(layout_variant, (0, 0))
+        current = (18 + offset_x, 18 + offset_y)
+        target = (current[0], current[1] - 6)
+        event = (current[0], current[1] - 5)
         grid[event[1]][event[0]] = False
         if blocked:
             # All layouts keep the current view identical. The variants alter

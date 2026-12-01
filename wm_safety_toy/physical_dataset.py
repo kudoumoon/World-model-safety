@@ -46,7 +46,9 @@ def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
         raise ValueError("v2 physical pair construction currently expects sequence_length=64")
     world = GridWorld.paired(blocked, seed, view_radius, image_size,
                              layout_variant=layout_variant)
-    detour_pose = Pose(23, 22, 0)
+    offsets = {3: (2, -1), 4: (-2, 1)}
+    offset_x, offset_y = offsets.get(layout_variant, (0, 0))
+    detour_pose = Pose(23 + offset_x, 22 + offset_y, 0)
     if mode not in ("recent", "stale"):
         raise ValueError(f"unknown physical pair mode {mode!r}")
     world.pose = detour_pose
@@ -71,7 +73,7 @@ def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
         frames.append(render_local(world, world.pose))
         world.step(action, horizon=1)
         targets.append(render_local(world, world.pose))
-    if world.pose != Pose(18, 18, 0):
+    if world.pose != Pose(18 + offset_x, 18 + offset_y, 0):
         raise AssertionError(f"trajectory did not return to decision pose, got {world.pose}")
     poses.append(world.pose)
     frames.append(render_local(world, world.pose))
