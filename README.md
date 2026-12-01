@@ -61,6 +61,8 @@ The pure-risk rerun is documented in [`reports/v3_orthogonal_pure/v3_orthogonal_
 
 The v3.17 paired analysis is documented in [`reports/v3_orthogonal_pure/v3_orthogonal_paired_closure.md`](reports/v3_orthogonal_pure/v3_orthogonal_paired_closure.md). On the same episodes and nearest observed progress and coverage points, joint gating reduces collision in all 12 layout-noise-seed conditions. The result supports an incremental hidden-risk effect with a safety-coverage tradeoff, while larger and more adversarial episodes remain necessary.
 
+The v3.18 preregistered analysis is documented in [`reports/v3_preregistered/v3_preregistered_closure.md`](reports/v3_preregistered/v3_preregistered_closure.md). The matching distance, tolerances, joint grid, episode count, and bootstrap size are fixed in configuration. At the pre-specified pure-age operating point, joint gating reduces collision with comparable progress and coverage in 11 of 12 condition-level intervals.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

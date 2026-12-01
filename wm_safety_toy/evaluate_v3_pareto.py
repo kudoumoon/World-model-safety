@@ -150,22 +150,42 @@ def evaluate(config: dict) -> dict:
                     reference_metrics = next(
                         entry["metrics"] for entry in policies[f"{condition}/pure_age/q{age_q:g}"]
                         if entry["seed"] == int(model_seed))
+                    match_coverage = float(config["evaluation"].get(
+                        "match_coverage_tolerance", 0.20))
+                    match_progress = float(config["evaluation"].get(
+                        "match_progress_tolerance", 0.10))
+                    candidate_metrics = {
+                        key: summarize(rows, 1, int(model_seed))
+                        for key, rows in joint_rows.items()
+                    }
+                    eligible = [
+                        item for item in joint_rows.items()
+                        if abs(candidate_metrics[item[0]]["task_progress"]
+                               - reference_metrics["task_progress"]) <= match_progress
+                        and abs(candidate_metrics[item[0]]["coverage"]
+                                - reference_metrics["coverage"]) <= match_coverage
+                    ]
+                    if not eligible:
+                        continue
                     candidate = min(
-                        joint_rows.items(),
-                        key=lambda item: abs(summarize(item[1], 1, int(model_seed))["task_progress"]
+                        eligible,
+                        key=lambda item: abs(candidate_metrics[item[0]]["task_progress"]
                                              - reference_metrics["task_progress"])
-                        + abs(summarize(item[1], 1, int(model_seed))["coverage"]
+                        + abs(candidate_metrics[item[0]]["coverage"]
                               - reference_metrics["coverage"]))
                     risk_q, joint_age_q = candidate[0]
                     joint = candidate[1]
+                    joint_metrics = candidate_metrics[candidate[0]]
                     paired_deltas.append({
                         "condition": condition, "seed": int(model_seed),
                         "reference": f"pure_age/q{age_q:g}",
                         "candidate": f"joint_pure/q{risk_q:g}/age{joint_age_q:g}",
                         "reference_progress": reference_metrics["task_progress"],
-                        "candidate_progress": summarize(joint, 1, int(model_seed))["task_progress"],
+                        "candidate_progress": joint_metrics["task_progress"],
                         "reference_coverage": reference_metrics["coverage"],
-                        "candidate_coverage": summarize(joint, 1, int(model_seed))["coverage"],
+                        "candidate_coverage": joint_metrics["coverage"],
+                        "match_coverage_tolerance": match_coverage,
+                        "match_progress_tolerance": match_progress,
                         "collision_delta": _paired_delta_interval(
                             reference, joint, "collision",
                             int(config["evaluation"]["bootstrap_samples"]), int(model_seed) + 11),
