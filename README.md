@@ -43,6 +43,8 @@ The v3.8 multi-step closed-loop extension is documented in [`reports/v3_closed_l
 
 The v3.9 strict surgery evaluation is documented in [`reports/v3_strict_surgery/v3_surgery_closure.md`](reports/v3_strict_surgery/v3_surgery_closure.md). It adds bidirectional ±1 event-window swaps and hidden-norm checks. Direction ablation changes the safety ranking, while event-local swaps retain much of the gap, indicating distributed recurrent safety context and motivating an explicit evidence-age abstention policy.
 
+The v3.10 stale-age intervention is included in [`reports/v3_closed_loop_long/v3_closed_loop_report.md`](reports/v3_closed_loop_long/v3_closed_loop_report.md). The age-only and joint risk-plus-age policies calibrate an evidence-age threshold on layout 0, abstain when the candidate sweep is unsupported or stale, and reach zero collision with progress across the tested held-out layouts and paired noise conditions at lower forward coverage.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

@@ -16,6 +16,7 @@ world:
 evaluation:
   calibration_pairs: 32
   calibration_coverage: 0.50
+  age_quantile: 0.50
   test_pairs: 1
   decision_steps: 4
   stale_dwells: [0, 14, 28, 42]

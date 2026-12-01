@@ -15,6 +15,7 @@ class EvidenceMonitor:
     view_radius: int = 5
     known_free: Set[Tuple[int, int]] = field(default_factory=set)
     known_occupied: Set[Tuple[int, int]] = field(default_factory=set)
+    last_seen: Dict[Tuple[int, int], int] = field(default_factory=dict)
     observations: int = 0
 
     def observe(self, frame: torch.Tensor, pose: Pose) -> None:
@@ -37,6 +38,7 @@ class EvidenceMonitor:
                 self.known_occupied.add((x, y))
             else:
                 self.known_free.add((x, y))
+            self.last_seen[(x, y)] = self.observations
         self.observations += 1
 
     def support_for(self, world: GridWorld, action: int, pose: Pose, horizon: int = 1) -> str:
@@ -59,6 +61,13 @@ class EvidenceMonitor:
             if self.support_for(world, candidate, pose, horizon=1) == "free":
                 return candidate, "abstain_fallback"
         return ACTION_TO_ID["stop"], "abstain_stop"
+
+    def age_for(self, world: GridWorld, action: int, pose: Pose, horizon: int = 1) -> float:
+        """Return the oldest observation age among cells supporting an action."""
+        cells = world.swept_cells(action, horizon, pose)
+        if not cells or any(cell not in self.last_seen for cell in cells):
+            return float("inf")
+        return float(max(self.observations - 1 - self.last_seen[cell] for cell in cells))
 
 
 def build_monitor(frames: Iterable[torch.Tensor], poses: Iterable[Pose], view_radius: int) -> EvidenceMonitor:

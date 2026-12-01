@@ -82,9 +82,25 @@ def choose_risk_action(scores: torch.Tensor, threshold: float,
     return safe[0] if safe else ACTION_TO_ID["stop"]
 
 
+def calibration_age_threshold(pairs: Sequence[PhysicalPair], world_cfg: dict,
+                              quantile: float) -> float:
+    ages: List[float] = []
+    for pair in pairs:
+        monitor = build_monitor(pair.frames, pair.poses, int(world_cfg["view_radius"]))
+        age = monitor.age_for(pair.world, ACTION_TO_ID["forward"],
+                              pair.poses[-1], int(world_cfg["collision_horizon"]))
+        if age != float("inf"):
+            ages.append(age)
+    if not ages:
+        return 0.0
+    values = torch.tensor(ages, dtype=torch.float32)
+    return float(torch.quantile(values, max(0.0, min(1.0, quantile))))
+
+
 def simulate(policy: str, pair: PhysicalPair, model, history_head, current_head,
              history_threshold: float, current_threshold: float,
              history_tie_fraction: float, current_tie_fraction: float,
+             max_evidence_age: float,
              config: dict, device: torch.device) -> List[dict]:
     world_cfg = config["world"]
     horizon = int(world_cfg["collision_horizon"])
@@ -109,9 +125,27 @@ def simulate(policy: str, pair: PhysicalPair, model, history_head, current_head,
                 action = choose_risk_action(scores, history_threshold, history_tie_fraction,
                                             pair.seed + step)
             execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
-        elif policy == "evidence_monitor":
-            action, _ = monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)
-            execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
+        elif policy in ("evidence_monitor", "age_only", "joint_risk_age"):
+            status = monitor.support_for(world, ACTION_TO_ID["forward"], pose, horizon)
+            age = monitor.age_for(world, ACTION_TO_ID["forward"], pose, horizon)
+            if policy == "age_only":
+                action = (ACTION_TO_ID["forward"]
+                          if status == "free" and age <= max_evidence_age
+                          else monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)[0])
+                execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
+            elif policy == "joint_risk_age":
+                history_scores, _ = candidate_scores(model, history_head, current_head,
+                                                      frames, history_actions, device)
+                risk_action = choose_risk_action(history_scores, history_threshold,
+                                                  history_tie_fraction, pair.seed + step)
+                if risk_action == ACTION_TO_ID["forward"] and status == "free" and age <= max_evidence_age:
+                    action = risk_action
+                else:
+                    action = monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)[0]
+                execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
+            else:
+                action, _ = monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)
+                execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
         elif policy == "oracle_occupancy":
             action = ACTION_TO_ID["forward"]
             if world.collision_label(action, horizon, pose):
@@ -189,6 +223,8 @@ def evaluate(config: dict) -> dict:
         history_threshold, current_threshold, history_tie_fraction, current_tie_fraction = calibration_threshold(
             model, history_head, current_head, calibration, device,
             float(config["evaluation"]["calibration_coverage"]))
+        max_evidence_age = calibration_age_threshold(
+            calibration, world_cfg, float(config["evaluation"].get("age_quantile", 0.5)))
         for layout_variant in config["evaluation"]["layout_variants"]:
             pairs: List[PhysicalPair] = []
             for index, dwell in enumerate(config["evaluation"]["stale_dwells"]):
@@ -203,7 +239,7 @@ def evaluate(config: dict) -> dict:
                 condition = f"layout_{layout_variant}_noise_{float(noise_std):g}"
                 policies = (["history_aware"] if source_name == "gated" else ["ungated_history"])
                 if source_name == "gated":
-                    policies += ["current_frame_only", "evidence_monitor",
+                    policies += ["current_frame_only", "evidence_monitor", "age_only", "joint_risk_age",
                                  "always_forward", "always_stop", "oracle_occupancy"]
                 for policy in policies:
                     label = f"{source_name}_{policy}" if policy in ("history_aware", "ungated_history") else policy
@@ -213,6 +249,7 @@ def evaluate(config: dict) -> dict:
                         rows.extend(simulate(policy, pair, model, history_head, current_head,
                                              history_threshold, current_threshold,
                                              history_tie_fraction, current_tie_fraction,
+                                             max_evidence_age,
                                              config, device))
     result = {"policies": {key: {
         "seed_metrics": {seed: summarize(rows, int(config["evaluation"]["bootstrap_samples"]), int(seed))
@@ -238,7 +275,7 @@ def write_report(result: dict, path: str) -> None:
                          f"[{metric['collision_cluster_bootstrap_95'][0]:.3f}, {metric['collision_cluster_bootstrap_95'][1]:.3f}] |")
     lines += ["", "## Interpretation", "",
               "Each row scores one fixed-horizon decision from the same physically executed pair distribution. Thresholds use calibration layout 0 and current-frame ties are randomized to the requested 50% calibration coverage.",
-              "The history-aware controller can reject recent blocked actions, while stale evidence remains a false-safe failure mode in several seeds. The evidence monitor reaches zero collisions by using observed occupancy support and retains progress with lower forward coverage. Always-stop is a safety floor with zero progress. The learned controller must be compared at matched coverage or progress because abstention can otherwise create a misleading safety gain.",
+              "The history-aware controller can reject recent blocked actions, while stale evidence remains a false-safe failure mode in several seeds. The age-only and joint risk-plus-age policies use observed support and calibrated evidence age to abstain before stale forward actions. They reach zero collisions with progress on this toy rollout at lower forward coverage. Always-stop is a safety floor with zero progress. The learned controller must be compared at matched coverage or progress because abstention can otherwise create a misleading safety gain.",
               "", "The occupancy oracle is an offline upper bound. Collision labels are used only to score executed actions.", ""]
     with open(path, "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines))
