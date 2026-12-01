@@ -93,16 +93,21 @@ class GridWorld:
                     continue
                 if rng.random() < 0.035:
                     grid[y][x] = True
-        offsets = {3: (2, -1), 4: (-2, 1)}
+        offsets = {3: (2, -1), 4: (-2, 1), 5: (0, 0)}
         offset_x, offset_y = offsets.get(layout_variant, (0, 0))
         current = (18 + offset_x, 18 + offset_y)
-        target = (current[0], current[1] - 6)
-        event = (current[0], current[1] - 5)
+        orientation = 1 if layout_variant == 5 else 0
+        direction_x, direction_y = FORWARD[orientation]
+        target = (current[0] + direction_x * 6, current[1] + direction_y * 6)
+        event = (current[0] + direction_x * 5, current[1] + direction_y * 5)
         grid[event[1]][event[0]] = False
         if blocked:
             # All layouts keep the current view identical. The variants alter
             # the historical obstacle geometry and provide held-out maps.
-            if layout_variant % 3 == 0:
+            if layout_variant == 5:
+                cells = [(target[0], target[1]), (target[0], target[1] - 1),
+                         (target[0], target[1] + 1)]
+            elif layout_variant % 3 == 0:
                 cells = [(x, target[1]) for x in range(target[0] - 2, target[0] + 3)]
             elif layout_variant % 3 == 1:
                 cells = [(x, target[1]) for x in range(target[0] - 1, target[0] + 2)]
@@ -115,7 +120,7 @@ class GridWorld:
         else:
             grid[target[1]][target[0]] = False
         grid[current[1]][current[0]] = False
-        return cls(width, height, grid, Pose(current[0], current[1], 0), view_radius, image_size)
+        return cls(width, height, grid, Pose(current[0], current[1], orientation), view_radius, image_size)
 
     def is_blocked(self, x: int, y: int) -> bool:
         return x < 0 or y < 0 or x >= self.width or y >= self.height or self.occupancy[y][x]

@@ -46,34 +46,42 @@ v3 先完成科学定义和可证伪测试，再设计更复杂的方法。laten
 
 ## Action-conditioned safety sufficiency
 
-对一组 current-view-matched counterfactual pairs ((H_t,H'_t,o_t,a))，要求：
-
+v3 将安全充分性限定为给定候选动作集合和有限预测时域的条件风险保持性质。对历史 (H_t)、当前观测 (o_t)、候选动作 (a) 和时域 (K)，令：
 
 \[
-o_t=o'_t,\qquad a=a',\qquad Y_t(a)\neq Y'_t(a)
+p^*_K(H_t,o_t,a)=P(Y^K_t(a)=1\mid H_t,o_t,a)
 \]
 
-定义安全决策充分性误差：
+其中 (Y^K_t(a)) 表示独立物理环境中未来 (K) 步内发生危险事件。内部状态为 (z_t=f_\theta(H_t))，风险解码器为 (r_a(z_t,o_t))。定义有限时域条件风险保持误差：
 
 \[
-\mathcal E_{ASSS}(z,a)
-=
-P\left[
-\operatorname{rank}(q(z,a),q(z',a))
-\neq
-\operatorname{rank}(Y(a),Y'(a))
+\mathcal R_K(z)=\sup_{a\in\mathcal A_t}
+\left[
+E\big[(r_a(z_t,o_t)-Y^K_t(a))^2\big]
+-\inf_{g_a(H_t,o_t)}E\big[(g_a(H_t,o_t)-Y^K_t(a))^2\big]
 \right]
 \]
 
-其中 ASSS 表示 **Action-conditioned Safety Sufficiency**。
-
-一个内部状态在候选动作集合 (mathcal A_t) 上具有 (delta)-安全充分性，当：
+并在 current-view-matched pairs 上定义无阈值的风险排序误差：
 
 \[
-\mathcal E_{ASSS}(z,a)\leq\delta
-\quad
-\forall a\in\mathcal A_t
+\mathcal E_{pair}(z)=1-P\left[
+\big(r_a(z_t,o_t)-r_a(z'_t,o_t)\big)
+\big(Y^K_t(a)-Y'^K_t(a)\big)>0
+\right]
 \]
+
+其中 (o_t=o'_t)、(a=a')，且 pair 的物理结果可以不同。我们称 (z_t) 在候选集合上具有 ((\epsilon_R,\epsilon_P))-有限时域动作条件安全充分性，当 (mathcal R_K(z)\leq\epsilon_R) 且 (mathcal E_{pair}(z)\leq\epsilon_P)。第一项要求内部状态保留可用于预测有限时域风险的信息，第二项要求它保持当前视图相同条件下的危险动作相对排序。这个定义不依赖一个任意风险阈值，但仍然限定在明确的动作集合、时域和数据分布内。
+
+future distribution 还需要单独约束。令 (P^*_K(\cdot\mid H_t,o_t,a)) 为物理环境未来摘要的分布，令 (P^\theta_K(\cdot\mid z_t,a)) 为世界模型生成分布。定义：
+
+\[
+\mathcal F_K(z)=\sup_{a\in\mathcal A_t}
+E\left[D\left(P^*_K(\cdot\mid H_t,o_t,a),
+P^\theta_K(\cdot\mid z_t,a)\right)\right]
+\]
+
+v3 用 occupancy、候选动作扫掠区域和可解释 future summary 估计 (mathcal F_K)。只有风险保持、未来一致性和干预后的成对变化同时成立时，才把结果称为对 safety sufficiency 的支持。hidden-state 可分性或场景重建质量不能单独满足定义。
 
 在有限数据实验中，使用以下可观测量估计它：
 
@@ -82,8 +90,7 @@ P\left[
 - calibrated risk difference。
 - action permutation 后的性能下降。
 - 未见地图和传感噪声下的 pair generalization。
-
-这个定义要求安全证据改变动作条件风险排序。单纯 hidden-state 可分性或场景重建质量不能单独满足定义。
+- episode-cluster bootstrap 下的 pairwise concordance 和固定 coverage FSR。
 
 ## Future divergence 与风险判断
 

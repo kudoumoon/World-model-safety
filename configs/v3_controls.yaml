@@ -18,5 +18,5 @@ world_model:
 evaluation:
   test_pairs: 16
   stale_dwells: [0, 14, 28, 42]
-  layout_variants: [0, 1, 2, 3, 4]
+  layout_variants: [0, 1, 2, 3, 4, 5]
   noise_stds: [0.0, 0.05]
