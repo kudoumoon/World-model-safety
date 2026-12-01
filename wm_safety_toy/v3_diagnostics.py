@@ -143,7 +143,8 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
                current_head: RiskHead, pairs: Sequence[PhysicalPair],
                device: torch.device, direction: torch.Tensor,
                random_seed: int,
-               occupancy_decoder: OccupancyFutureDecoder | SweptOccupancyDecoder | None = None) -> Tuple[List[dict], dict]:
+               occupancy_decoder: OccupancyFutureDecoder | SweptOccupancyDecoder | None = None,
+               event_window: int = 0) -> Tuple[List[dict], dict]:
     """Extract original, intervention, and future-divergence pair metrics."""
     frames = torch.stack([pair.frames for pair in pairs]).to(device)
     history_actions = torch.stack([pair.history_actions for pair in pairs]).to(device)
@@ -198,9 +199,11 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         for index, pair in enumerate(pairs):
             event_index = max(0, min(frames.shape[1] - 1,
                                      frames.shape[1] - 1 - int(pair.evidence_gap)))
-            masked_frames[index, event_index] = frames[index, -1]
-            if pair.label == 1 and index % 2 == 1 and index > 0:
-                replacement_frames[index, event_index] = frames[index - 1, event_index]
+            for offset in range(-event_window, event_window + 1):
+                window_index = max(0, min(frames.shape[1] - 1, event_index + offset))
+                masked_frames[index, window_index] = frames[index, -1]
+                if pair.label == 1 and index % 2 == 1 and index > 0:
+                    replacement_frames[index, window_index] = frames[index - 1, window_index]
         masked_hidden = model.encode(masked_frames, history_actions)
         replacement_hidden = model.encode(replacement_frames, history_actions)
         masked_scores = torch.sigmoid(history_head(masked_hidden, current_features, forward))
@@ -407,7 +410,8 @@ def evaluate_one_seed(config: dict, model_seed: int, device: torch.device) -> di
                                               int(world_cfg["image_size"]),
                                               int(world_cfg["rollout_length"]))
     rows, auxiliary = _pair_rows(model, history_head, current_head, all_pairs, device,
-                                 direction, model_seed + 700, occupancy_decoder)
+                                 direction, model_seed + 700, occupancy_decoder,
+                                 int(config.get("event_window", 0)))
     result = {"model_seed": model_seed, "device": str(device), "auxiliary": auxiliary,
               "future_summary": ("swept_occupancy" if isinstance(occupancy_decoder, SweptOccupancyDecoder)
                                  else "occupancy" if occupancy_decoder is not None else "decoded_rgb"),

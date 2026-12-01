@@ -35,6 +35,8 @@ The v3.4 action-specific swept occupancy experiment is documented in [`reports/v
 
 The v3.5 action-gated consistency experiment is documented in [`reports/v3_gated_diagnostics/v3_surgery_closure.md`](reports/v3_gated_diagnostics/v3_surgery_closure.md). It adds a non-relevant-action invariance loss while preserving the forward occupancy margin. Risk AUROC reaches about 0.824 and risk/future Spearman remains about 0.870, while the right-action future gap is still too large and seed variance remains visible.
 
+The v3.6 held-out evaluation is documented in [`reports/v3_ood/v3_ood_report.md`](reports/v3_ood/v3_ood_report.md). The evidence direction is calibrated on layout 0 and tested on layouts 1 and 2 with paired sensor noise up to 0.05 and an event window of ±1. Current-view equality is preserved and risk/future synchronization remains positive, while seed 17 exposes a remaining risk-ranking stability gap.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

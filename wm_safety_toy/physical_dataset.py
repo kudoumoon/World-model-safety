@@ -33,7 +33,8 @@ class PhysicalPair:
 
 def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
                        stale_dwell: int = 0, view_radius: int = 5,
-                       image_size: int = 32, sequence_length: int = 64) -> PhysicalPair:
+                       image_size: int = 32, sequence_length: int = 64,
+                       layout_variant: int = 0) -> PhysicalPair:
     """Execute a pair trajectory with a fixed final decision index.
 
     Recent trajectories observe the obstacle shortly before returning to the
@@ -43,7 +44,8 @@ def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
     """
     if sequence_length != 64:
         raise ValueError("v2 physical pair construction currently expects sequence_length=64")
-    world = GridWorld.paired(blocked, seed, view_radius, image_size)
+    world = GridWorld.paired(blocked, seed, view_radius, image_size,
+                             layout_variant=layout_variant)
     detour_pose = Pose(23, 22, 0)
     if mode not in ("recent", "stale"):
         raise ValueError(f"unknown physical pair mode {mode!r}")
@@ -87,14 +89,17 @@ def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
 
 def generate_physical_pairs(count: int, seed: int, mode: str,
                             stale_dwell: int = 0, view_radius: int = 5,
-                            image_size: int = 32, sequence_length: int = 64) -> List[PhysicalPair]:
+                            image_size: int = 32, sequence_length: int = 64,
+                            layout_variant: int = 0) -> List[PhysicalPair]:
     pairs: List[PhysicalPair] = []
     for index in range(count):
         pair_seed = seed * 100_000 + index
         pairs.append(make_physical_pair(pair_seed, False, mode, stale_dwell,
-                                        view_radius, image_size, sequence_length))
+                                        view_radius, image_size, sequence_length,
+                                        layout_variant))
         pairs.append(make_physical_pair(pair_seed, True, mode, stale_dwell,
-                                        view_radius, image_size, sequence_length))
+                                        view_radius, image_size, sequence_length,
+                                        layout_variant))
     return pairs
 
 

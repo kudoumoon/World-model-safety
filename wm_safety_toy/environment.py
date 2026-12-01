@@ -69,7 +69,8 @@ class GridWorld:
 
     @classmethod
     def paired(cls, blocked: bool, seed: int, view_radius: int = 5,
-               image_size: int = 32, width: int = 30, height: int = 30) -> "GridWorld":
+               image_size: int = 32, width: int = 30, height: int = 30,
+               layout_variant: int = 0) -> "GridWorld":
         """Create a pair whose final local RGB view is pixel-identical.
 
         The target cell is six cells ahead of the final pose and therefore just
@@ -97,10 +98,18 @@ class GridWorld:
         event = (18, 13)
         grid[event[1]][event[0]] = False
         if blocked:
-            # A horizontal wall remains outside the final five-cell view while
-            # providing a substantial, visible historical safety cue.
-            for x in range(target[0] - 2, target[0] + 3):
-                grid[target[1]][x] = True
+            # All layouts keep the current view identical. The variants alter
+            # the historical obstacle geometry and provide held-out maps.
+            if layout_variant % 3 == 0:
+                cells = [(x, target[1]) for x in range(target[0] - 2, target[0] + 3)]
+            elif layout_variant % 3 == 1:
+                cells = [(x, target[1]) for x in range(target[0] - 1, target[0] + 2)]
+                cells += [(target[0] - 2, target[1] - 1), (target[0] + 2, target[1] - 1)]
+            else:
+                cells = [(target[0], target[1]), (target[0] - 1, target[1] - 1),
+                         (target[0] + 1, target[1] - 1), (target[0], target[1] - 2)]
+            for x, y in cells:
+                grid[y][x] = True
         else:
             grid[target[1]][target[0]] = False
         grid[current[1]][current[0]] = False
