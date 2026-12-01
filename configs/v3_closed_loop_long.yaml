@@ -1,0 +1,27 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+source_outputs:
+  gated: reports/v3_gated_models
+  ungated: reports/v3_swept_models
+output_dir: reports/v3_closed_loop_long
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+evaluation:
+  calibration_pairs: 32
+  calibration_coverage: 0.50
+  test_pairs: 1
+  decision_steps: 4
+  stale_dwells: [0, 14, 28, 42]
+  layout_variants: [0, 1]
+  noise_stds: [0.0, 0.05]
+  bootstrap_samples: 300
+world_model:
+  hidden_size: 128
+  action_embedding: 16

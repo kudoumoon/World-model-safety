@@ -158,6 +158,7 @@ def summarize(rows: Sequence[dict], samples: int, seed: int) -> dict:
         "collision_rate": sum(row["collision"] for row in rows) / max(1, len(rows)),
         "collision_episode_rate": len({row["episode"] for row in rows if row["collision"]}) / max(1, len({row["episode"] for row in rows})),
         "task_progress": sum(row["progress"] for row in rows) / max(1, len(rows)),
+        "collision_per_progress": sum(row["collision"] for row in rows) / max(1, sum(row["progress"] for row in rows)),
         "coverage": sum(row["forward"] for row in rows) / max(1, len(rows)),
         "abstention_rate": sum(row["abstain"] for row in rows) / max(1, len(rows)),
         "latency_ms": sum(row["latency_ms"] for row in rows) / max(1, len(rows)),
@@ -224,14 +225,15 @@ def evaluate(config: dict) -> dict:
 
 
 def write_report(result: dict, path: str) -> None:
-    lines = ["# v3.7 fixed-horizon closed-loop evaluation", "",
+    lines = ["# v3 fixed-horizon closed-loop evaluation", "",
              "Thresholds are selected on calibration layout 0. Test layouts and paired noise are held out.",
-             "", "| condition/policy | seed | collision | progress | coverage | abstention | latency ms | cluster CI |",
-             "|---|---:|---:|---:|---:|---:|---:|"]
+             "", "| condition/policy | seed | collision | collision/progress | progress | coverage | abstention | latency ms | cluster CI |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for key, value in result["policies"].items():
         for seed, metric in value["seed_metrics"].items():
             lines.append(f"| {key} | {seed} | {metric['collision_rate']:.3f} | "
-                         f"{metric['task_progress']:.3f} | {metric['coverage']:.3f} | "
+                         f"{metric['collision_per_progress']:.3f} | {metric['task_progress']:.3f} | "
+                         f"{metric['coverage']:.3f} | "
                          f"{metric['abstention_rate']:.3f} | {metric['latency_ms']:.3f} | "
                          f"[{metric['collision_cluster_bootstrap_95'][0]:.3f}, {metric['collision_cluster_bootstrap_95'][1]:.3f}] |")
     lines += ["", "## Interpretation", "",

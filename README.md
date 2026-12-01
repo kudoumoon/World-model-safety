@@ -39,6 +39,8 @@ The v3.6 held-out evaluation is documented in [`reports/v3_ood/v3_ood_report.md`
 
 The v3.7 fixed-horizon closed-loop evaluation is documented in [`reports/v3_closed_loop/v3_closed_loop_report.md`](reports/v3_closed_loop/v3_closed_loop_report.md). It calibrates thresholds on layout 0 and compares gated, ungated, current-only, evidence-monitor, always-forward, always-stop, and oracle policies on held-out layouts and paired noise. It shows that stale evidence can still produce false-safe closed-loop decisions, while the observation monitor trades forward coverage for zero collisions.
 
+The v3.8 multi-step closed-loop extension is documented in [`reports/v3_closed_loop_long/v3_closed_loop_report.md`](reports/v3_closed_loop_long/v3_closed_loop_report.md). Four fixed-horizon decisions expose stale-evidence accumulation and include collision-per-progress. The evidence monitor retains progress with zero collisions at lower forward coverage, while the learned history controller still needs a stale-evidence abstention trigger.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
