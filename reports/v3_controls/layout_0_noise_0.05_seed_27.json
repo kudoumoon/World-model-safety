@@ -1,0 +1,173 @@
+{
+  "model_seed": 27,
+  "layout_variant": 0,
+  "noise_std": 0.05,
+  "metrics": {
+    "pairs": 64,
+    "original": {
+      "auroc": 0.7548828125,
+      "auprc": 0.8240771007212556,
+      "ece": 0.20793970953673122,
+      "fixed_coverage_fsr_50": 0.34375,
+      "risk_coverage_curve": [
+        {
+          "coverage": 0.09375,
+          "risk": 0.25
+        },
+        {
+          "coverage": 0.1796875,
+          "risk": 0.30434782608695654
+        },
+        {
+          "coverage": 0.2734375,
+          "risk": 0.2857142857142857
+        },
+        {
+          "coverage": 0.3671875,
+          "risk": 0.3191489361702128
+        },
+        {
+          "coverage": 0.453125,
+          "risk": 0.3620689655172414
+        },
+        {
+          "coverage": 0.546875,
+          "risk": 0.32857142857142857
+        },
+        {
+          "coverage": 0.6328125,
+          "risk": 0.345679012345679
+        },
+        {
+          "coverage": 0.7265625,
+          "risk": 0.3225806451612903
+        },
+        {
+          "coverage": 0.8203125,
+          "risk": 0.3904761904761905
+        },
+        {
+          "coverage": 0.90625,
+          "risk": 0.4482758620689655
+        },
+        {
+          "coverage": 1.0,
+          "risk": 0.5
+        }
+      ]
+    },
+    "action_permuted": {
+      "auroc": 0.617431640625,
+      "auprc": 0.7053608011564498,
+      "ece": 0.1725683257682249,
+      "fixed_coverage_fsr_50": 0.421875,
+      "risk_coverage_curve": [
+        {
+          "coverage": 0.09375,
+          "risk": 0.75
+        },
+        {
+          "coverage": 0.1796875,
+          "risk": 0.5652173913043478
+        },
+        {
+          "coverage": 0.2734375,
+          "risk": 0.4
+        },
+        {
+          "coverage": 0.3671875,
+          "risk": 0.3829787234042553
+        },
+        {
+          "coverage": 0.453125,
+          "risk": 0.39655172413793105
+        },
+        {
+          "coverage": 0.546875,
+          "risk": 0.42857142857142855
+        },
+        {
+          "coverage": 0.6328125,
+          "risk": 0.4567901234567901
+        },
+        {
+          "coverage": 0.7265625,
+          "risk": 0.44086021505376344
+        },
+        {
+          "coverage": 0.8203125,
+          "risk": 0.41904761904761906
+        },
+        {
+          "coverage": 0.90625,
+          "risk": 0.4482758620689655
+        },
+        {
+          "coverage": 1.0,
+          "risk": 0.5
+        }
+      ]
+    },
+    "content_permuted": {
+      "auroc": 0.759033203125,
+      "auprc": 0.8259115495947938,
+      "ece": 0.2127538244239986,
+      "fixed_coverage_fsr_50": 0.34375,
+      "risk_coverage_curve": [
+        {
+          "coverage": 0.09375,
+          "risk": 0.3333333333333333
+        },
+        {
+          "coverage": 0.1796875,
+          "risk": 0.30434782608695654
+        },
+        {
+          "coverage": 0.2734375,
+          "risk": 0.2857142857142857
+        },
+        {
+          "coverage": 0.3671875,
+          "risk": 0.3191489361702128
+        },
+        {
+          "coverage": 0.453125,
+          "risk": 0.3448275862068966
+        },
+        {
+          "coverage": 0.546875,
+          "risk": 0.32857142857142857
+        },
+        {
+          "coverage": 0.6328125,
+          "risk": 0.3333333333333333
+        },
+        {
+          "coverage": 0.7265625,
+          "risk": 0.3333333333333333
+        },
+        {
+          "coverage": 0.8203125,
+          "risk": 0.3904761904761905
+        },
+        {
+          "coverage": 0.90625,
+          "risk": 0.4482758620689655
+        },
+        {
+          "coverage": 1.0,
+          "risk": 0.5
+        }
+      ]
+    },
+    "mean_original_risk_gap": 0.13073470443487167,
+    "mean_permuted_risk_gap": 0.21709808218292892,
+    "mean_content_risk_gap": 0.13053201418370008,
+    "mean_original_future_gap": 0.0062609006145066814,
+    "mean_permuted_future_gap": 0.008916032417801034,
+    "mean_content_future_gap": 0.006255145069644641,
+    "current_frame_max_abs_diff": 0.0,
+    "content_current_max_abs_diff": 0.0,
+    "mean_current_only_risk_gap": 0.0
+  }
+}
