@@ -36,6 +36,35 @@ class OccupancyFutureDecoder(nn.Module):
         return self.network(hidden).reshape(hidden.shape[0], 1, size, size)
 
 
+def swept_occupancy(world: GridWorld, pose: Pose, action: int,
+                    horizon: int = 6) -> torch.Tensor:
+    """Return the occupancy sequence along one candidate action sweep."""
+    cells = world.swept_cells(action, horizon=horizon, pose=pose)
+    if not cells:
+        cells = [(pose.x, pose.y)]
+    cells = cells + [cells[-1]] * max(0, horizon - len(cells))
+    values = [float(world.is_blocked(x, y)) for x, y in cells[:horizon]]
+    return torch.tensor(values, dtype=torch.float32).reshape(1, 1, horizon)
+
+
+class SweptOccupancyDecoder(nn.Module):
+    """Decode action-conditioned occupancy along the future swept path."""
+
+    summary_type = "swept_occupancy"
+
+    def __init__(self, hidden_size: int = 128, horizon: int = 6):
+        super().__init__()
+        self.horizon = horizon
+        self.network = nn.Sequential(
+            nn.Linear(hidden_size, 128),
+            nn.ReLU(),
+            nn.Linear(128, horizon),
+        )
+
+    def forward(self, hidden: torch.Tensor) -> torch.Tensor:
+        return self.network(hidden).reshape(hidden.shape[0], 1, 1, self.horizon)
+
+
 def swept_mask(action: int, radius: int = 6) -> torch.Tensor:
     """Mask the candidate-action corridor in a current-pose occupancy patch."""
     size = 2 * radius + 1

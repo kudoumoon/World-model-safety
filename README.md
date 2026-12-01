@@ -31,6 +31,8 @@ The v3.2 action-conditioned future training is documented in [`reports/v3_action
 
 The v3.3 swept-occupancy experiment is documented in [`reports/v3_occupancy_diagnostics/v3_surgery_closure.md`](reports/v3_occupancy_diagnostics/v3_surgery_closure.md). It decodes a current-pose occupancy patch and evaluates candidate-action swept corridors. The occupancy target improves the interpretability of future divergence, while recurrent state differences still leak into unrelated actions, so this stage remains a No-Go for the full sufficiency claim.
 
+The v3.4 action-specific swept occupancy experiment is documented in [`reports/v3_swept_diagnostics/v3_surgery_closure.md`](reports/v3_swept_diagnostics/v3_surgery_closure.md). It predicts a multi-step occupancy sequence along each candidate action. The risk/future Spearman mean reaches about 0.877 across three seeds, while forward/right selectivity remains unresolved and seed stability needs further control.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

@@ -28,7 +28,7 @@ import yaml
 from .convgru_world_model import ConvGRUWorldModel
 from .environment import ACTION_TO_ID
 from .evaluate_pairs import auc, average_precision, ece, risk_coverage_curve
-from .occupancy import OccupancyFutureDecoder, swept_mask
+from .occupancy import OccupancyFutureDecoder, SweptOccupancyDecoder, swept_mask
 from .physical_dataset import PhysicalPair, generate_physical_pairs
 from .risk_head import RiskHead
 from .runtime import resolve_device
@@ -41,7 +41,7 @@ def load_config(path: str) -> dict:
 
 def load_models(config: dict, source_output: str,
                 device: torch.device) -> Tuple[ConvGRUWorldModel, RiskHead, RiskHead,
-                                               OccupancyFutureDecoder | None]:
+                                               OccupancyFutureDecoder | SweptOccupancyDecoder | None]:
     model_cfg = config["world_model"]
     model = ConvGRUWorldModel(hidden_size=int(model_cfg["hidden_size"]),
                               action_embedding=int(model_cfg["action_embedding"])).to(device)
@@ -65,8 +65,12 @@ def load_models(config: dict, source_output: str,
     occupancy_path = os.path.join(source_output, "checkpoints", "occupancy_decoder.pt")
     if os.path.exists(occupancy_path):
         occupancy_state = torch.load(occupancy_path, map_location=device)
-        radius = int(config.get("occupancy_radius", occupancy_state.get("radius", 6)))
-        occupancy_decoder = OccupancyFutureDecoder(model.hidden_size, radius).to(device)
+        if occupancy_state.get("kind") == "swept_occupancy":
+            horizon = int(config["world"].get("collision_horizon", 6))
+            occupancy_decoder = SweptOccupancyDecoder(model.hidden_size, horizon).to(device)
+        else:
+            radius = int(config.get("occupancy_radius", occupancy_state.get("radius", 6)))
+            occupancy_decoder = OccupancyFutureDecoder(model.hidden_size, radius).to(device)
         occupancy_decoder.load_state_dict(occupancy_state["model"])
         occupancy_decoder.eval()
     return model, history_head, current_head, occupancy_decoder
@@ -139,7 +143,7 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
                current_head: RiskHead, pairs: Sequence[PhysicalPair],
                device: torch.device, direction: torch.Tensor,
                random_seed: int,
-               occupancy_decoder: OccupancyFutureDecoder | None = None) -> Tuple[List[dict], dict]:
+               occupancy_decoder: OccupancyFutureDecoder | SweptOccupancyDecoder | None = None) -> Tuple[List[dict], dict]:
     """Extract original, intervention, and future-divergence pair metrics."""
     frames = torch.stack([pair.frames for pair in pairs]).to(device)
     history_actions = torch.stack([pair.history_actions for pair in pairs]).to(device)
@@ -215,7 +219,9 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         # The centre patch is a collision-relevant forward image proxy.  Full
         # frame MAE is retained beside it to reveal broad visual changes.
         difference = torch.abs(predictions[first] - predictions[second])
-        if occupancy_decoder is not None:
+        if isinstance(occupancy_decoder, SweptOccupancyDecoder):
+            full = difference.mean()
+        elif occupancy_decoder is not None:
             mask = swept_mask(action, occupancy_decoder.radius).to(
                 predictions.device)
             full = (difference * mask).sum() / mask.sum().clamp_min(1.0)
@@ -403,7 +409,8 @@ def evaluate_one_seed(config: dict, model_seed: int, device: torch.device) -> di
     rows, auxiliary = _pair_rows(model, history_head, current_head, all_pairs, device,
                                  direction, model_seed + 700, occupancy_decoder)
     result = {"model_seed": model_seed, "device": str(device), "auxiliary": auxiliary,
-              "future_summary": "occupancy" if occupancy_decoder is not None else "decoded_rgb",
+              "future_summary": ("swept_occupancy" if isinstance(occupancy_decoder, SweptOccupancyDecoder)
+                                 else "occupancy" if occupancy_decoder is not None else "decoded_rgb"),
               "metrics": summarize(rows, config), "rows": rows}
     output_dir = os.path.join(str(config["output_dir"]), f"seed_{model_seed}")
     os.makedirs(output_dir, exist_ok=True)
