@@ -53,6 +53,8 @@ The v3.13 orientation-shift evaluation is documented in [`reports/v3_ood_orienta
 
 The v3.14 matched operating-point comparison is documented in [`reports/v3_pareto/v3_pareto_closure.md`](reports/v3_pareto/v3_pareto_closure.md). Risk-only, age-only, and joint risk-plus-age policies are evaluated on the same pairs with episode-cluster bootstrap. Age-only and joint policies reach the same zero-collision, progress-preserving operating point in this pilot, so the current evidence-age trigger explains the safety gain without a demonstrated incremental hidden-risk benefit.
 
+The v3.15 orthogonal policy comparison is documented in [`reports/v3_orthogonal/v3_orthogonal_closure.md`](reports/v3_orthogonal/v3_orthogonal_closure.md). Pure age, pure observation support, pure hidden risk, and a stop-on-failure joint policy now use separate fallbacks. The joint policy lowers collision on recent blocked cases, with a corresponding progress and coverage tradeoff. This corrects the v3.14 monitor-fallback confound and leaves matched-progress superiority as the next test.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

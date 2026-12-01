@@ -125,21 +125,33 @@ def simulate(policy: str, pair: PhysicalPair, model, history_head, current_head,
                 action = choose_risk_action(scores, history_threshold, history_tie_fraction,
                                             pair.seed + step)
             execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
-        elif policy in ("evidence_monitor", "age_only", "joint_risk_age"):
+        elif policy in ("evidence_monitor", "age_only", "joint_risk_age",
+                        "pure_age", "pure_support", "joint_pure"):
             status = monitor.support_for(world, ACTION_TO_ID["forward"], pose, horizon)
             age = monitor.age_for(world, ACTION_TO_ID["forward"], pose, horizon)
-            if policy == "age_only":
+            if policy == "pure_age":
+                action = (ACTION_TO_ID["forward"] if age <= max_evidence_age
+                          else ACTION_TO_ID["stop"])
+                execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
+            elif policy == "pure_support":
+                action = (ACTION_TO_ID["forward"] if status == "free"
+                          else ACTION_TO_ID["stop"])
+                execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
+            elif policy == "age_only":
                 action = (ACTION_TO_ID["forward"]
                           if status == "free" and age <= max_evidence_age
                           else monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)[0])
                 execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1
-            elif policy == "joint_risk_age":
+            elif policy in ("joint_risk_age", "joint_pure"):
                 history_scores, _ = candidate_scores(model, history_head, current_head,
                                                       frames, history_actions, device)
                 risk_action = choose_risk_action(history_scores, history_threshold,
                                                   history_tie_fraction, pair.seed + step)
-                if risk_action == ACTION_TO_ID["forward"] and status == "free" and age <= max_evidence_age:
+                if (risk_action == ACTION_TO_ID["forward"] and age <= max_evidence_age
+                        and (policy == "joint_pure" or status == "free")):
                     action = risk_action
+                elif policy == "joint_pure":
+                    action = ACTION_TO_ID["stop"]
                 else:
                     action = monitor.choose_action(world, pose, ACTION_TO_ID["forward"], horizon)[0]
                 execution_horizon = horizon if action == ACTION_TO_ID["forward"] else 1

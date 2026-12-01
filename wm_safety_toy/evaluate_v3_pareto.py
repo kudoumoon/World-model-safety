@@ -77,24 +77,35 @@ def evaluate(config: dict) -> dict:
                     rows = []
                     for pair in noisy_pairs:
                         rows.extend(simulate(
-                            "age_only", pair, model, history_head, current_head,
+                            "pure_age", pair, model, history_head, current_head,
                             risk_thresholds[0.5][0], risk_thresholds[0.5][1],
                             risk_thresholds[0.5][2], risk_thresholds[0.5][3],
                             age_threshold, config, device))
-                    policies[f"{condition}/age_only/q{q:g}"].append({
+                    policies[f"{condition}/pure_age/q{q:g}"].append({
                         "seed": int(model_seed), "coverage_target": None,
                         "age_quantile": q, "metrics": summarize(
                             rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
+                rows = []
+                for pair in noisy_pairs:
+                    rows.extend(simulate(
+                        "pure_support", pair, model, history_head, current_head,
+                        risk_thresholds[0.5][0], risk_thresholds[0.5][1],
+                        risk_thresholds[0.5][2], risk_thresholds[0.5][3],
+                        float("inf"), config, device))
+                policies[f"{condition}/support_only"].append({
+                    "seed": int(model_seed), "coverage_target": None,
+                    "age_quantile": None, "metrics": summarize(
+                        rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
                 for risk_q, threshold_info in risk_thresholds.items():
                     for age_q, age_threshold in age_thresholds.items():
                         history_threshold, current_threshold, history_tie, current_tie = threshold_info
                         rows = []
                         for pair in noisy_pairs:
                             rows.extend(simulate(
-                                "joint_risk_age", pair, model, history_head, current_head,
+                                "joint_pure", pair, model, history_head, current_head,
                                 history_threshold, current_threshold, history_tie, current_tie,
                                 age_threshold, config, device))
-                        policies[f"{condition}/joint/q{risk_q:g}/age{age_q:g}"].append({
+                        policies[f"{condition}/joint_pure/q{risk_q:g}/age{age_q:g}"].append({
                             "seed": int(model_seed), "coverage_target": risk_q,
                             "age_quantile": age_q, "metrics": summarize(
                                 rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
@@ -107,8 +118,8 @@ def evaluate(config: dict) -> dict:
 
 
 def write_report(result: dict, path: str) -> None:
-    lines = ["# v3.14 matched operating-point policy comparison", "",
-             "All policies use the same physically executed pairs. Risk-only varies the calibrated history-risk coverage, age-only varies the calibrated evidence-age quantile, and joint varies both.",
+    lines = ["# v3.15 orthogonal safety policy comparison", "",
+             "All policies use the same physically executed pairs. Risk-only uses hidden risk, pure_age uses only evidence age and stops otherwise, support_only uses only observation-derived support and stops otherwise, and joint_pure requires both age and hidden risk and stops otherwise.",
              "", "| policy | seed | target risk coverage | age quantile | collision | progress | coverage | abstention | collision/progress | cluster CI |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for key, entries in result["policies"].items():
         for entry in entries:
