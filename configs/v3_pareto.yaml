@@ -1,0 +1,27 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+source_output_dir: reports/v3_gated_models
+output_dir: reports/v3_pareto
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+evaluation:
+  calibration_pairs: 4
+  calibration_dwells: [0, 14, 28, 42]
+  test_pairs: 2
+  decision_steps: 2
+  stale_dwells: [0, 14, 28, 42]
+  layout_variants: [1, 5]
+  noise_stds: [0.0, 0.05]
+  risk_coverages: [0.25, 0.50, 0.75]
+  age_quantiles: [0.25, 0.50, 0.75]
+  bootstrap_samples: 300

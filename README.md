@@ -51,6 +51,8 @@ The v3.12 control evaluation is documented in [`reports/v3_controls/v3_controls_
 
 The v3.13 orientation-shift evaluation is documented in [`reports/v3_ood_orientation/v3_ood_orientation_closure.md`](reports/v3_ood_orientation/v3_ood_orientation_closure.md). A held-out camera orientation preserves exact current-view matching and retains positive risk/future association across nine paired-noise conditions. The concept specification now defines finite-horizon conditional risk-preserving sufficiency with a threshold-free pairwise ranking criterion and a separate future-distribution criterion.
 
+The v3.14 matched operating-point comparison is documented in [`reports/v3_pareto/v3_pareto_closure.md`](reports/v3_pareto/v3_pareto_closure.md). Risk-only, age-only, and joint risk-plus-age policies are evaluated on the same pairs with episode-cluster bootstrap. Age-only and joint policies reach the same zero-collision, progress-preserving operating point in this pilot, so the current evidence-age trigger explains the safety gain without a demonstrated incremental hidden-risk benefit.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
