@@ -155,16 +155,26 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
                              device=device)
         right = torch.full((len(pairs),), ACTION_TO_ID["right"], dtype=torch.long,
                            device=device)
+        left = torch.full((len(pairs),), ACTION_TO_ID["left"], dtype=torch.long,
+                          device=device)
+        backward = torch.full((len(pairs),), ACTION_TO_ID["backward"], dtype=torch.long,
+                              device=device)
         history_scores = torch.sigmoid(history_head(hidden, current_features, forward))
         history_right_scores = torch.sigmoid(history_head(hidden, current_features, right))
         current_scores = torch.sigmoid(current_head(torch.zeros_like(hidden), current_features,
                                                      forward))
         forward_hidden, future_forward_rgb = _advance(model, hidden, frames[:, -1], forward)
         right_hidden, future_right_rgb = _advance(model, hidden, frames[:, -1], right)
+        left_hidden, future_left_rgb = _advance(model, hidden, frames[:, -1], left)
+        backward_hidden, future_backward_rgb = _advance(model, hidden, frames[:, -1], backward)
         future_forward = (occupancy_decoder(forward_hidden)
                           if occupancy_decoder is not None else future_forward_rgb)
         future_right = (occupancy_decoder(right_hidden)
                         if occupancy_decoder is not None else future_right_rgb)
+        future_left = (occupancy_decoder(left_hidden)
+                       if occupancy_decoder is not None else future_left_rgb)
+        future_backward = (occupancy_decoder(backward_hidden)
+                           if occupancy_decoder is not None else future_backward_rgb)
 
         # Direct hidden-state interventions retain the current frame and action.
         pair_norm = torch.linalg.vector_norm(hidden, dim=1, keepdim=True).clamp_min(1e-8)
@@ -257,6 +267,10 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         original_future, original_patch = future_gap(future_forward, blocked_index, free_index)
         right_future, right_patch = future_gap(future_right, blocked_index, free_index,
                                                ACTION_TO_ID["right"])
+        left_future, left_patch = future_gap(future_left, blocked_index, free_index,
+                                             ACTION_TO_ID["left"])
+        backward_future, backward_patch = future_gap(future_backward, blocked_index, free_index,
+                                                     ACTION_TO_ID["backward"])
         ablated_future, ablated_patch = future_gap(future_ablated, blocked_index, free_index)
         random_future, random_patch = future_gap(future_random, blocked_index, free_index)
         masked_future, masked_patch = future_gap(future_masked, blocked_index, free_index)
@@ -279,6 +293,10 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
             "future_patch_gap": original_patch,
             "future_right_gap": right_future,
             "future_right_patch_gap": right_patch,
+            "future_left_gap": left_future,
+            "future_left_patch_gap": left_patch,
+            "future_backward_gap": backward_future,
+            "future_backward_patch_gap": backward_patch,
             "action_selectivity": float(original_future - right_future),
             "risk_action_selectivity": float(
                 (history_scores[blocked_index] - history_right_scores[blocked_index])
@@ -377,6 +395,8 @@ def summarize(rows: Sequence[dict], config: dict) -> dict:
         "mean_risk_action_selectivity": _mean(rows, "risk_action_selectivity"),
         "mean_forward_future_gap": _mean(rows, "future_gap"),
         "mean_right_future_gap": _mean(rows, "future_right_gap"),
+        "mean_left_future_gap": _mean(rows, "future_left_gap"),
+        "mean_backward_future_gap": _mean(rows, "future_backward_gap"),
         "mean_ablation_risk_gap": _mean(rows, "ablation_risk_gap"),
         "mean_ablation_future_gap": _mean(rows, "ablation_future_gap"),
         "mean_masked_risk_gap": _mean(rows, "masked_risk_gap"),

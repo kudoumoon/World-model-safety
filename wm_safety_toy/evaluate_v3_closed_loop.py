@@ -114,11 +114,16 @@ def simulate(policy: str, pair: PhysicalPair, model, history_head, current_head,
     rows: List[dict] = []
     for step in range(steps):
         start = time.perf_counter()
-        if policy in ("history_aware", "ungated_history", "current_frame_only"):
+        if policy in ("history_aware", "ungated_history", "current_frame_only", "pure_risk"):
             history_scores, current_scores = candidate_scores(
                 model, history_head, current_head, frames, history_actions, device)
             scores = current_scores if policy == "current_frame_only" else history_scores
-            if policy == "current_frame_only":
+            if policy == "pure_risk":
+                risk_action = choose_risk_action(scores, history_threshold,
+                                                  history_tie_fraction, pair.seed + step)
+                action = (ACTION_TO_ID["forward"] if risk_action == ACTION_TO_ID["forward"]
+                          else ACTION_TO_ID["stop"])
+            elif policy == "current_frame_only":
                 action = choose_risk_action(scores, current_threshold, current_tie_fraction,
                                             pair.seed + step)
             else:

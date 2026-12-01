@@ -66,7 +66,7 @@ def evaluate(config: dict) -> dict:
                     rows = []
                     for pair in noisy_pairs:
                         rows.extend(simulate(
-                            "history_aware", pair, model, history_head, current_head,
+                            "pure_risk", pair, model, history_head, current_head,
                             history_threshold, current_threshold, history_tie, current_tie,
                             float("inf"), config, device))
                     policies[f"{condition}/risk_only/q{q:g}"] .append({
@@ -119,7 +119,7 @@ def evaluate(config: dict) -> dict:
 
 def write_report(result: dict, path: str) -> None:
     lines = ["# v3.15 orthogonal safety policy comparison", "",
-             "All policies use the same physically executed pairs. Risk-only uses hidden risk, pure_age uses only evidence age and stops otherwise, support_only uses only observation-derived support and stops otherwise, and joint_pure requires both age and hidden risk and stops otherwise.",
+             "All policies use the same physically executed pairs. pure_risk uses hidden risk to forward or stop, pure_age uses only evidence age to forward or stop, support_only uses only observation-derived support to forward or stop, and joint_pure requires both age and hidden risk and stops otherwise.",
              "", "| policy | seed | target risk coverage | age quantile | collision | progress | coverage | abstention | collision/progress | cluster CI |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for key, entries in result["policies"].items():
         for entry in entries:

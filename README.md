@@ -55,6 +55,10 @@ The v3.14 matched operating-point comparison is documented in [`reports/v3_paret
 
 The v3.15 orthogonal policy comparison is documented in [`reports/v3_orthogonal/v3_orthogonal_closure.md`](reports/v3_orthogonal/v3_orthogonal_closure.md). Pure age, pure observation support, pure hidden risk, and a stop-on-failure joint policy now use separate fallbacks. The joint policy lowers collision on recent blocked cases, with a corresponding progress and coverage tradeoff. This corrects the v3.14 monitor-fallback confound and leaves matched-progress superiority as the next test.
 
+The v3.16 action-local future evaluation is documented in [`reports/v3_action_local/v3_action_local_closure.md`](reports/v3_action_local/v3_action_local_closure.md). Forward future gaps remain positive under held-out position and orientation layouts, but the gap is not reliably larger than backward or left gaps. The future chain therefore remains a decoded risk-linked signal without a strong action-locality claim. v3.16 also adds `pure_risk`, which forwards only when the hidden risk head accepts the forward action and stops otherwise.
+
+The pure-risk rerun is documented in [`reports/v3_orthogonal_pure/v3_orthogonal_pure_closure.md`](reports/v3_orthogonal_pure/v3_orthogonal_pure_closure.md). After equalizing fallback behavior, joint risk-plus-age reduces collision relative to pure age on the orientation-shift conditions, with a coverage and progress tradeoff. Paired nearest-operating-point deltas remain required before calling this a Pareto improvement.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

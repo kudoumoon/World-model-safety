@@ -1,0 +1,3588 @@
+{
+  "policies": {
+    "layout_1_noise_0/risk_only/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.171875,
+          "collision_per_progress": 0.0,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 18.506797843826917,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.15625,
+          "collision_per_progress": 0.8,
+          "coverage": 0.28125,
+          "abstention_rate": 0.71875,
+          "latency_ms": 15.084923234269354,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.21875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 16.8263959531032,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/risk_only/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.234375,
+          "collision_per_progress": 0.26666666666666666,
+          "coverage": 0.296875,
+          "abstention_rate": 0.703125,
+          "latency_ms": 7.565379812206174,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 8.392818562299453,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.375,
+          "collision_per_progress": 0.3333333333333333,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 6.803852078121508,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/risk_only/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 10.131758391025869,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.375,
+          "collision_per_progress": 1.0,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 11.27328301555508,
+          "collision_cluster_bootstrap_95": [
+            0.28125,
+            0.46875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.5,
+          "collision_per_progress": 0.5,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 10.1778406094013,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.375
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/pure_age/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015644906284251192,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014528421445447748,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01409787529382811,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/pure_age/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01420418755060382,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015101968983799452,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014211390521268186,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/pure_age/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013931500006947317,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.018030140495284286,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015286406323866686,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/support_only": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.013529343561913265,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.014732781551174412,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.01515620323289113,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.25/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.171875,
+          "collision_per_progress": 0.0,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 9.88885251587135,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 8.491633124833697,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 10.204467140681572,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.25/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.171875,
+          "collision_per_progress": 0.0,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 7.370754280998426,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 7.159102999821698,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 6.985337843900652,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.25/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.171875,
+          "collision_per_progress": 0.0,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 7.176061406482859,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 9.437798437545553,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 8.922103187614994,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.5/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.21875,
+          "collision_per_progress": 0.2857142857142857,
+          "coverage": 0.28125,
+          "abstention_rate": 0.71875,
+          "latency_ms": 10.055369531585256,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 7.7490897186294205,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.1875,
+          "collision_per_progress": 0.3333333333333333,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 10.130663062739131,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.5/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.21875,
+          "collision_per_progress": 0.2857142857142857,
+          "coverage": 0.28125,
+          "abstention_rate": 0.71875,
+          "latency_ms": 6.875669624776037,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 7.472029718712747,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.1875,
+          "collision_per_progress": 0.3333333333333333,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 7.238377015596598,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.5/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.21875,
+          "collision_per_progress": 0.2857142857142857,
+          "coverage": 0.28125,
+          "abstention_rate": 0.71875,
+          "latency_ms": 9.846359593723264,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 9.337059718745877,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.1875,
+          "collision_per_progress": 0.3333333333333333,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 8.340030515569197,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.75/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.517082827803279,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.118263515451417,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.541999718739589,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.75/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.239317780999954,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 10.477578390691633,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 10.31006957794034,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0/joint_pure/q0.75/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 8.573621390382868,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.25367192194426,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.110615015733401,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/risk_only/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.312178609026887,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.109375,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.203125,
+          "collision_per_progress": 0.5384615384615384,
+          "coverage": 0.3125,
+          "abstention_rate": 0.6875,
+          "latency_ms": 7.380997593600114,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.203125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 6.578526093392156,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/risk_only/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 10.02608498436075,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.4375,
+          "task_progress": 0.21875,
+          "collision_per_progress": 0.8571428571428571,
+          "coverage": 0.40625,
+          "abstention_rate": 0.59375,
+          "latency_ms": 9.707402000060483,
+          "collision_cluster_bootstrap_95": [
+            0.078125,
+            0.3125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 10.212289640890049,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/risk_only/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.362563374670117,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.375,
+          "collision_per_progress": 1.0,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 7.206126859216511,
+          "collision_cluster_bootstrap_95": [
+            0.28125,
+            0.46875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 7.7481352185486685,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/pure_age/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015464999819414516,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014867671893625811,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014061453214253561,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/pure_age/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014050062361548044,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012960078038304346,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013811281348807825,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/pure_age/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01427114068519586,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012594828092460375,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013685828264442534,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/support_only": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.013251515838419436,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.012726734496482095,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.011741468767922925,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.25/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 14.501708734371732,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.046875,
+          "collision_episode_rate": 0.1875,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.6,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 13.650693890667753,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.09375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 13.381357203058997,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.25/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.794734374897416,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.046875,
+          "collision_episode_rate": 0.1875,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.6,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 7.159090218863184,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.09375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.042928671978643,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.25/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 11.35446489053038,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.046875,
+          "collision_episode_rate": 0.1875,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.6,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 8.406608343648259,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.09375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 9.741563640659479,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.5/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.368945843779784,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 8.639702500033763,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.683949640522769,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.5/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.305756953087439,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 7.481925390948163,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.701927625021199,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.5/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 10.787416609332467,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 8.828474484232629,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 10.690960828355855,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.75/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 7.6390115625031285,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.824169421496663,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 8.164427218673609,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.75/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 9.727323937397614,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 10.311378046765185,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 10.910721422021652,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_1_noise_0.05/joint_pure/q0.75/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.75,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 6.898460953038921,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 8.132878390597398,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 7.619315031320184,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/risk_only/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 10.038596609376782,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.21875,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.09375,
+          "collision_per_progress": 2.3333333333333335,
+          "coverage": 0.3125,
+          "abstention_rate": 0.6875,
+          "latency_ms": 10.679016765891447,
+          "collision_cluster_bootstrap_95": [
+            0.078125,
+            0.375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.09375,
+          "collision_per_progress": 1.0,
+          "coverage": 0.1875,
+          "abstention_rate": 0.8125,
+          "latency_ms": 14.335733156201513,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/risk_only/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.265625,
+          "collision_episode_rate": 0.8125,
+          "task_progress": 0.203125,
+          "collision_per_progress": 1.3076923076923077,
+          "coverage": 0.46875,
+          "abstention_rate": 0.53125,
+          "latency_ms": 6.569123609494909,
+          "collision_cluster_bootstrap_95": [
+            0.1875,
+            0.34375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.140625,
+          "collision_per_progress": 2.6666666666666665,
+          "coverage": 0.515625,
+          "abstention_rate": 0.484375,
+          "latency_ms": 7.323222812715358,
+          "collision_cluster_bootstrap_95": [
+            0.1875,
+            0.5625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.28125,
+          "collision_episode_rate": 0.625,
+          "task_progress": 0.15625,
+          "collision_per_progress": 1.8,
+          "coverage": 0.4375,
+          "abstention_rate": 0.5625,
+          "latency_ms": 6.9733297810898875,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.421875
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/risk_only/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.5,
+          "coverage": 0.625,
+          "abstention_rate": 0.375,
+          "latency_ms": 7.208128906427191,
+          "collision_cluster_bootstrap_95": [
+            0.3125,
+            0.4375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.5625,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 3.0,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 7.254660702926685,
+          "collision_cluster_bootstrap_95": [
+            0.421875,
+            0.703125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.484375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.234375,
+          "collision_per_progress": 2.066666666666667,
+          "coverage": 0.71875,
+          "abstention_rate": 0.28125,
+          "latency_ms": 9.471197546588428,
+          "collision_cluster_bootstrap_95": [
+            0.34375,
+            0.609375
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/pure_age/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013769797135410045,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014039484312888817,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013473031231114874,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/pure_age/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012843250146943319,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013890390448523249,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013803047181681904,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/pure_age/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012111140506476659,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015061797114412911,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01401267149958585,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/support_only": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.009974578063065564,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.014893000241045229,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.010886875315918587,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.25/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 12.361697468804778,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.6666666666666666,
+          "coverage": 0.15625,
+          "abstention_rate": 0.84375,
+          "latency_ms": 15.465188562643561,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.0,
+          "coverage": 0.09375,
+          "abstention_rate": 0.90625,
+          "latency_ms": 7.662945187405512,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.25/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 7.05830254673856,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.6666666666666666,
+          "coverage": 0.15625,
+          "abstention_rate": 0.84375,
+          "latency_ms": 7.193744281380532,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.0,
+          "coverage": 0.09375,
+          "abstention_rate": 0.90625,
+          "latency_ms": 7.04327939064342,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.25/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 8.480346093733715,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.6666666666666666,
+          "coverage": 0.15625,
+          "abstention_rate": 0.84375,
+          "latency_ms": 8.680816343940023,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.0,
+          "coverage": 0.09375,
+          "abstention_rate": 0.90625,
+          "latency_ms": 6.695981812640639,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.5/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.203125,
+          "collision_per_progress": 0.3076923076923077,
+          "coverage": 0.265625,
+          "abstention_rate": 0.734375,
+          "latency_ms": 6.860978827944564,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 7.867587437431212,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.15625,
+          "collision_per_progress": 0.4,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 9.984217656210603,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.5/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.203125,
+          "collision_per_progress": 0.3076923076923077,
+          "coverage": 0.265625,
+          "abstention_rate": 0.734375,
+          "latency_ms": 7.051956640850676,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 7.787354312483785,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.15625,
+          "collision_per_progress": 0.4,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 6.931864375019359,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.5/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.203125,
+          "collision_per_progress": 0.3076923076923077,
+          "coverage": 0.265625,
+          "abstention_rate": 0.734375,
+          "latency_ms": 10.342623562564768,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.109375
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 9.626214156241986,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.15625,
+          "collision_per_progress": 0.4,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 9.56833035957061,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.75/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.043561968657741,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.3859804061839895,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.234375,
+          "collision_per_progress": 0.5333333333333333,
+          "coverage": 0.359375,
+          "abstention_rate": 0.640625,
+          "latency_ms": 7.004839031196752,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.75/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 8.144150890757373,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 9.81069771876264,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.234375,
+          "collision_per_progress": 0.5333333333333333,
+          "coverage": 0.359375,
+          "abstention_rate": 0.640625,
+          "latency_ms": 7.029315124839286,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0/joint_pure/q0.75/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.5,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.552976093563757,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.23497201573764,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.234375,
+          "collision_per_progress": 0.5333333333333333,
+          "coverage": 0.359375,
+          "abstention_rate": 0.640625,
+          "latency_ms": 9.869821218615016,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.1875
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/risk_only/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.484375,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.9375,
+          "coverage": 0.734375,
+          "abstention_rate": 0.265625,
+          "latency_ms": 10.513529155957713,
+          "collision_cluster_bootstrap_95": [
+            0.453125,
+            0.5
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.4375,
+          "task_progress": 0.109375,
+          "collision_per_progress": 2.142857142857143,
+          "coverage": 0.34375,
+          "abstention_rate": 0.65625,
+          "latency_ms": 9.699245671981771,
+          "collision_cluster_bootstrap_95": [
+            0.078125,
+            0.40625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.553102171698356,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/risk_only/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.484375,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.9375,
+          "coverage": 0.734375,
+          "abstention_rate": 0.265625,
+          "latency_ms": 7.6234922501612346,
+          "collision_cluster_bootstrap_95": [
+            0.453125,
+            0.5
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.28125,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.140625,
+          "collision_per_progress": 2.0,
+          "coverage": 0.421875,
+          "abstention_rate": 0.578125,
+          "latency_ms": 7.338451828161396,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.46875
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 10.044101218852575,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/risk_only/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.484375,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.9375,
+          "coverage": 0.734375,
+          "abstention_rate": 0.265625,
+          "latency_ms": 6.591334843960794,
+          "collision_cluster_bootstrap_95": [
+            0.453125,
+            0.5
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.5625,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 3.0,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 7.248168750038531,
+          "collision_cluster_bootstrap_95": [
+            0.421875,
+            0.703125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.21875,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.125,
+          "collision_per_progress": 1.75,
+          "coverage": 0.34375,
+          "abstention_rate": 0.65625,
+          "latency_ms": 7.413468234176435,
+          "collision_cluster_bootstrap_95": [
+            0.125,
+            0.328125
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/pure_age/q0.25": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013655921975441743,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.0118283594474633,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013374327920701035,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/pure_age/q0.5": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013790734158192208,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012893750010789518,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013803547005863948,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/pure_age/q0.75": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013533078231375839,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012992030860914383,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014223718721950718,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/support_only": [
+      {
+        "seed": 7,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.013284812325764506,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.013117468483869743,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": null,
+        "age_quantile": null,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.0,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 0.011555593744105863,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.25/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 12.879956671952186,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 13.205090593771729,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 14.157029108957886,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.25/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 7.245488500075226,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 7.17309957786938,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 6.943205827951715,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.25/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 8.664449187506307,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.078125,
+          "collision_per_progress": 0.8,
+          "coverage": 0.140625,
+          "abstention_rate": 0.859375,
+          "latency_ms": 9.782681875037724,
+          "collision_cluster_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.25,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 10.331867468778455,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.5/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 7.352211374779927,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 7.3444675778659985,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 6.919785906347897,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.5/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 9.223991968667633,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 7.232304156559621,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.1898852970093685,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.5/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 8.319865312614638,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.078125,
+          "collision_episode_rate": 0.3125,
+          "task_progress": 0.09375,
+          "collision_per_progress": 0.8333333333333334,
+          "coverage": 0.171875,
+          "abstention_rate": 0.828125,
+          "latency_ms": 9.671103390928693,
+          "collision_cluster_bootstrap_95": [
+            0.03125,
+            0.140625
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.5,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "collision_per_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 11.232239265609678,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.75/age0.25": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 8.055098765453295,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.50405290642675,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.25,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 7.059612969044338,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.75/age0.5": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 11.048646015979102,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 9.70364384380673,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.5,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 9.60476459374604,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ],
+    "layout_5_noise_0.05/joint_pure/q0.75/age0.75": [
+      {
+        "seed": 7,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.234375,
+          "collision_episode_rate": 0.9375,
+          "task_progress": 0.25,
+          "collision_per_progress": 0.9375,
+          "coverage": 0.484375,
+          "abstention_rate": 0.515625,
+          "latency_ms": 7.998432765418784,
+          "collision_cluster_bootstrap_95": [
+            0.203125,
+            0.25
+          ]
+        }
+      },
+      {
+        "seed": 17,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.1875,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.1875,
+          "collision_per_progress": 1.0,
+          "coverage": 0.375,
+          "abstention_rate": 0.625,
+          "latency_ms": 7.133951499952218,
+          "collision_cluster_bootstrap_95": [
+            0.140625,
+            0.234375
+          ]
+        }
+      },
+      {
+        "seed": 27,
+        "coverage_target": 0.75,
+        "age_quantile": 0.75,
+        "metrics": {
+          "collision_rate": 0.09375,
+          "collision_episode_rate": 0.375,
+          "task_progress": 0.125,
+          "collision_per_progress": 0.75,
+          "coverage": 0.21875,
+          "abstention_rate": 0.78125,
+          "latency_ms": 6.799266046812136,
+          "collision_cluster_bootstrap_95": [
+            0.046875,
+            0.15625
+          ]
+        }
+      }
+    ]
+  }
+}
