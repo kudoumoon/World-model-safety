@@ -21,6 +21,8 @@ The script trains the toy world model and risk heads for each configured seed, e
 
 The v1 experiment-to-review closure is documented in [`reports/v1_closure.md`](reports/v1_closure.md). It records the evidence supported by this pilot, the reviewer-style score, and the acceptance criteria for the next toy-world stage.
 
+The v2 history-aware validation is documented in [`reports/v2_history_closure.md`](reports/v2_history_closure.md). It uses physically executed counterfactual trajectories and fixed-coverage comparison between a frozen history state and current-frame-only risk heads.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

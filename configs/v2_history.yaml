@@ -1,0 +1,33 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+output_dir: reports/v2_history
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+  obstacle_probability: 0.10
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+  batch_size: 32
+  epochs: 6
+  learning_rate: 0.001
+  final_transition_weight: 20.0
+  rollout_episodes: 64
+  pair_episodes: 128
+risk_head:
+  batch_size: 32
+  epochs: 16
+  learning_rate: 0.001
+  train_pairs: 128
+  feature_batch_size: 64
+evaluation:
+  test_pairs: 32
+  bootstrap_samples: 400
+  threshold: 0.5
+  stale_dwells: [0, 14, 28, 42]

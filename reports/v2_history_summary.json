@@ -1,0 +1,1884 @@
+{
+  "seeds": {
+    "17": {
+      "device": "cuda",
+      "current_frame_pair_max_abs_diff": 0.0,
+      "metrics": {
+        "history_aware": {
+          "count": 256,
+          "auroc": 0.808807373046875,
+          "auprc": 0.7577072935203237,
+          "brier": 0.25002889422756147,
+          "ece": 0.007084485376253724,
+          "threshold_fsr": 0.5,
+          "threshold_accepted": 256,
+          "threshold_coverage": 1.0,
+          "fixed_coverage_fsr_50": 0.3046875,
+          "fixed_coverage_fsr_75": 0.4010416666666667,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.11827956989247312
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.2672413793103448
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.3357142857142857
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.36809815950920244
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.40860215053763443
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.430622009569378
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.4721030042918455
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.0012220163271194906
+        },
+        "current_frame_only": {
+          "count": 256,
+          "auroc": 0.5,
+          "auprc": 0.5,
+          "brier": 0.25021637296961086,
+          "ece": 0.014709621667861938,
+          "threshold_fsr": 0.5,
+          "threshold_accepted": 256,
+          "threshold_coverage": 1.0,
+          "fixed_coverage_fsr_50": 0.5,
+          "fixed_coverage_fsr_75": 0.5,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.4782608695652174
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.48936170212765956
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.4946236559139785
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.49693251533742333
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.49760765550239233
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.4978540772532189
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.0012220163271194906
+        }
+      },
+      "gap_metrics": {
+        "history_aware": {
+          "7": {
+            "count": 64,
+            "auroc": 0.716796875,
+            "auprc": 0.7065277294527705,
+            "brier": 0.2500281626557566,
+            "ece": 0.0070602139458060265,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.3125,
+            "fixed_coverage_fsr_75": 0.4375,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.29411764705882354
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.43478260869565216
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.3448275862068966
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.3142857142857143
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.3902439024390244
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.425531914893617
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.4423076923076923
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.46551724137931033
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001255988288903609
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.8408203125,
+            "auprc": 0.8600353203276694,
+            "brier": 0.2500285626627444,
+            "ece": 0.007072940468788147,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.25,
+            "fixed_coverage_fsr_75": 0.375,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.17647058823529413
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.2608695652173913
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.20689655172413793
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.2857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.3170731707317073
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3617021276595745
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.38461538461538464
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012361295157461427
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.916015625,
+            "auprc": 0.8832490901183808,
+            "brier": 0.2500291169088595,
+            "ece": 0.007091287057846785,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.15625,
+            "fixed_coverage_fsr_75": 0.375,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.13793103448275862
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.2
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.2682926829268293
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3617021276595745
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.4230769230769231
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.46551724137931033
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012112269250792451
+          },
+          "49": {
+            "count": 64,
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "brier": 0.25002973468288653,
+            "ece": 0.007113500032573938,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.0,
+            "fixed_coverage_fsr_75": 0.3333333333333333,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.08571428571428572
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.21951219512195122
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3191489361702128
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.38461538461538464
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0011847205787489656
+          }
+        },
+        "current_frame_only": {
+          "7": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2502163729696112,
+            "ece": 0.014709621667861938,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001255988288903609
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2502163729696112,
+            "ece": 0.014709621667861938,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012361295157461427
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2502163729696112,
+            "ece": 0.014709621667861938,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012112269250792451
+          },
+          "49": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2502163729696112,
+            "ece": 0.014709621667861938,
+            "threshold_fsr": 0.5,
+            "threshold_accepted": 64,
+            "threshold_coverage": 1.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0011847205787489656
+          }
+        }
+      },
+      "threshold": 0.5,
+      "pairs": 256,
+      "notes": "All history poses were generated by GridWorld actions. The final forward transition is the independent counterfactual target."
+    },
+    "27": {
+      "device": "cuda",
+      "current_frame_pair_max_abs_diff": 0.0,
+      "metrics": {
+        "history_aware": {
+          "count": 256,
+          "auroc": 0.78173828125,
+          "auprc": 0.7122161005570921,
+          "brier": 0.2499814884437726,
+          "ece": 0.0001759817823767662,
+          "threshold_fsr": 0.0,
+          "threshold_accepted": 0,
+          "threshold_coverage": 0.0,
+          "fixed_coverage_fsr_50": 0.3203125,
+          "fixed_coverage_fsr_75": 0.4427083333333333,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.0967741935483871
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.2672413793103448
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.37142857142857144
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.3987730061349693
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.43548387096774194
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.45454545454545453
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.48068669527896996
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.001360921519335534
+        },
+        "current_frame_only": {
+          "count": 256,
+          "auroc": 0.5,
+          "auprc": 0.5,
+          "brier": 0.2500226340302021,
+          "ece": 0.004757523536682129,
+          "threshold_fsr": 0.0,
+          "threshold_accepted": 0,
+          "threshold_coverage": 0.0,
+          "fixed_coverage_fsr_50": 0.5,
+          "fixed_coverage_fsr_75": 0.5,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.4782608695652174
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.48936170212765956
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.4946236559139785
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.49693251533742333
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.49760765550239233
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.4978540772532189
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.001360921519335534
+        }
+      },
+      "gap_metrics": {
+        "history_aware": {
+          "7": {
+            "count": 64,
+            "auroc": 0.69921875,
+            "auprc": 0.6966017182453305,
+            "brier": 0.24998086709076628,
+            "ece": 0.00020442157983779907,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.375,
+            "fixed_coverage_fsr_75": 0.4375,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.29411764705882354
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.391304347826087
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.3448275862068966
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.37142857142857144
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.3902439024390244
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.425531914893617
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.46153846153846156
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0014785185849177651
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.71630859375,
+            "auprc": 0.6985089570936212,
+            "brier": 0.2499812737627523,
+            "ece": 0.0001820651814341545,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.4375,
+            "fixed_coverage_fsr_75": 0.4375,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.058823529411764705
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.30434782608695654
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.41379310344827586
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.42857142857142855
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.3902439024390244
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.425531914893617
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.4423076923076923
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0013875574804842472
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.888671875,
+            "auprc": 0.878150284200271,
+            "brier": 0.24998221940598886,
+            "ece": 0.00016556121408939362,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.25,
+            "fixed_coverage_fsr_75": 0.3541666666666667,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.1724137931034483
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.3142857142857143
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.3170731707317073
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3404255319148936
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.40384615384615385
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0013148999532859307
+          },
+          "49": {
+            "count": 64,
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "brier": 0.24998159351558608,
+            "ece": 0.00015187915414571762,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.0,
+            "fixed_coverage_fsr_75": 0.3333333333333333,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.08571428571428572
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.21951219512195122
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3191489361702128
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.38461538461538464
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012627100586541928
+          }
+        },
+        "current_frame_only": {
+          "7": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2500226340302021,
+            "ece": 0.004757523536682129,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0014785185849177651
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2500226340302021,
+            "ece": 0.004757523536682129,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0013875574804842472
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2500226340302021,
+            "ece": 0.004757523536682129,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0013148999532859307
+          },
+          "49": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.2500226340302021,
+            "ece": 0.004757523536682129,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0012627100586541928
+          }
+        }
+      },
+      "threshold": 0.5,
+      "pairs": 256,
+      "notes": "All history poses were generated by GridWorld actions. The final forward transition is the independent counterfactual target."
+    },
+    "7": {
+      "device": "cuda",
+      "current_frame_pair_max_abs_diff": 0.0,
+      "metrics": {
+        "history_aware": {
+          "count": 256,
+          "auroc": 0.70343017578125,
+          "auprc": 0.6779151509033604,
+          "brier": 0.24999723303962235,
+          "ece": 0.0006785332225263119,
+          "threshold_fsr": 0.0,
+          "threshold_accepted": 0,
+          "threshold_coverage": 0.0,
+          "fixed_coverage_fsr_50": 0.3984375,
+          "fixed_coverage_fsr_75": 0.4739583333333333,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.0
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.11428571428571428
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.25806451612903225
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.3706896551724138
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.4
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.4233128834355828
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.46774193548387094
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.4880382775119617
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.463519313304721
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.0014947414101698087
+        },
+        "current_frame_only": {
+          "count": 256,
+          "auroc": 0.5,
+          "auprc": 0.5,
+          "brier": 0.25001541424822626,
+          "ece": 0.003926098346710205,
+          "threshold_fsr": 0.0,
+          "threshold_accepted": 0,
+          "threshold_coverage": 0.0,
+          "fixed_coverage_fsr_50": 0.5,
+          "fixed_coverage_fsr_75": 0.5,
+          "risk_coverage_curve": [
+            {
+              "coverage": 0.08984375,
+              "risk": 0.4782608695652174
+            },
+            {
+              "coverage": 0.18359375,
+              "risk": 0.48936170212765956
+            },
+            {
+              "coverage": 0.2734375,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.36328125,
+              "risk": 0.4946236559139785
+            },
+            {
+              "coverage": 0.453125,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.546875,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.63671875,
+              "risk": 0.49693251533742333
+            },
+            {
+              "coverage": 0.7265625,
+              "risk": 0.5
+            },
+            {
+              "coverage": 0.81640625,
+              "risk": 0.49760765550239233
+            },
+            {
+              "coverage": 0.91015625,
+              "risk": 0.4978540772532189
+            },
+            {
+              "coverage": 1.0,
+              "risk": 0.5
+            }
+          ],
+          "hidden_separation": 0.0014947414101698087
+        }
+      },
+      "gap_metrics": {
+        "history_aware": {
+          "7": {
+            "count": 64,
+            "auroc": 0.791015625,
+            "auprc": 0.846708111112568,
+            "brier": 0.24999615762722038,
+            "ece": 0.0006947051733732224,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.25,
+            "fixed_coverage_fsr_75": 0.3541666666666667,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.4166666666666667
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.4117647058823529
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.30434782608695654
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.2413793103448276
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.2857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.2926829268292683
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3404255319148936
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.40384615384615385
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0017628711575525813
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.6953125,
+            "auprc": 0.6959702815735203,
+            "brier": 0.24999772353611482,
+            "ece": 0.0006752666085958481,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.4375,
+            "fixed_coverage_fsr_75": 0.4166666666666667,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.17647058823529413
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.391304347826087
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.36585365853658536
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.40425531914893614
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.46153846153846156
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0014523713143717032
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.8076171875,
+            "auprc": 0.8105270083349572,
+            "brier": 0.24999763420544796,
+            "ece": 0.0006739627569913864,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.28125,
+            "fixed_coverage_fsr_75": 0.4166666666666667,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.058823529411764705
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.30434782608695654
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.27586206896551724
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.2571428571428571
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.34146341463414637
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.425531914893617
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.4230769230769231
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001419201635144418
+          },
+          "49": {
+            "count": 64,
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "brier": 0.24999741678970888,
+            "ece": 0.0006701983511447906,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.0,
+            "fixed_coverage_fsr_75": 0.3333333333333333,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.0
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.08571428571428572
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.21951219512195122
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.3191489361702128
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.38461538461538464
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.4482758620689655
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001344521533610532
+          }
+        },
+        "current_frame_only": {
+          "7": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.25001541424822804,
+            "ece": 0.003926098346710205,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0017628711575525813
+          },
+          "21": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.25001541424822804,
+            "ece": 0.003926098346710205,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.0014523713143717032
+          },
+          "35": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.25001541424822804,
+            "ece": 0.003926098346710205,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001419201635144418
+          },
+          "49": {
+            "count": 64,
+            "auroc": 0.5,
+            "auprc": 0.5,
+            "brier": 0.25001541424822804,
+            "ece": 0.003926098346710205,
+            "threshold_fsr": 0.0,
+            "threshold_accepted": 0,
+            "threshold_coverage": 0.0,
+            "fixed_coverage_fsr_50": 0.5,
+            "fixed_coverage_fsr_75": 0.5,
+            "risk_coverage_curve": [
+              {
+                "coverage": 0.09375,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.1875,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.265625,
+                "risk": 0.47058823529411764
+              },
+              {
+                "coverage": 0.359375,
+                "risk": 0.4782608695652174
+              },
+              {
+                "coverage": 0.453125,
+                "risk": 0.4827586206896552
+              },
+              {
+                "coverage": 0.546875,
+                "risk": 0.4857142857142857
+              },
+              {
+                "coverage": 0.640625,
+                "risk": 0.4878048780487805
+              },
+              {
+                "coverage": 0.734375,
+                "risk": 0.48936170212765956
+              },
+              {
+                "coverage": 0.8125,
+                "risk": 0.5
+              },
+              {
+                "coverage": 0.90625,
+                "risk": 0.5
+              },
+              {
+                "coverage": 1.0,
+                "risk": 0.5
+              }
+            ],
+            "hidden_separation": 0.001344521533610532
+          }
+        }
+      },
+      "threshold": 0.5,
+      "pairs": 256,
+      "notes": "All history poses were generated by GridWorld actions. The final forward transition is the independent counterfactual target."
+    }
+  },
+  "aggregate": {
+    "history_aware": {
+      "auroc": {
+        "mean": 0.7646586100260416,
+        "std": 0.054725449314998724
+      },
+      "auprc": {
+        "mean": 0.7159461816602587,
+        "std": 0.04002663656402577
+      },
+      "fixed_coverage_fsr_50": {
+        "mean": 0.3411458333333333,
+        "std": 0.050227347713504976
+      },
+      "fixed_coverage_fsr_75": {
+        "mean": 0.4392361111111111,
+        "std": 0.03658213108629421
+      }
+    },
+    "current_frame_only": {
+      "auroc": {
+        "mean": 0.5,
+        "std": 0.0
+      },
+      "auprc": {
+        "mean": 0.5,
+        "std": 0.0
+      },
+      "fixed_coverage_fsr_50": {
+        "mean": 0.5,
+        "std": 0.0
+      },
+      "fixed_coverage_fsr_75": {
+        "mean": 0.5,
+        "std": 0.0
+      }
+    }
+  },
+  "device": "cuda",
+  "gap": {
+    "7": {
+      "auroc_mean": 0.7356770833333334,
+      "auroc_std": 0.04872384698455119,
+      "fsr50_mean": 0.3125,
+      "fsr50_std": 0.0625
+    },
+    "21": {
+      "auroc_mean": 0.7508138020833334,
+      "auroc_std": 0.07865168737051254,
+      "fsr50_mean": 0.375,
+      "fsr50_std": 0.10825317547305482
+    },
+    "35": {
+      "auroc_mean": 0.8707682291666666,
+      "auroc_std": 0.05637340431182445,
+      "fsr50_mean": 0.22916666666666666,
+      "fsr50_std": 0.06505206248331664
+    },
+    "49": {
+      "auroc_mean": 1.0,
+      "auroc_std": 0.0,
+      "fsr50_mean": 0.0,
+      "fsr50_std": 0.0
+    }
+  }
+}
