@@ -1,0 +1,1124 @@
+{
+  "policies": {
+    "layout_0_noise_0/gated_history_aware": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 9.557035312354856,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 8.422186437428536,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 9.291339187484482,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/current_frame_only": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 7.656589312432516,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        },
+        "17": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 10.167642687520129,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        },
+        "27": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 19.66973106232217,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/evidence_monitor": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.0130659998376359,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.02732231234858773,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01725537481434003,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/always_forward": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.00960006275363412,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.015604312125105935,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.008560624792153249,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/always_stop": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.0047441253627766855,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.0076654372378470725,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004089687536179554,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/oracle_occupancy": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013848750199940696,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013563625202550611,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012956249975104583,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/gated_history_aware": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 9.088894875162623,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.0625,
+          "abstention_rate": 0.9375,
+          "latency_ms": 6.574175000196192,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 20.28920593750172,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/current_frame_only": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 8.03333824967467,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.25
+          ]
+        },
+        "17": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 7.88628000020708,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 18.909573312612338,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/evidence_monitor": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013296062320478086,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.020975312622795173,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015088875102264865,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/always_forward": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.010192999980063178,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.010778437399494578,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.007544062668785045,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/always_stop": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.0044748750269718585,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.0054230627029028255,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004148500352130213,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/oracle_occupancy": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01216693738115282,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014430437317969336,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014541187624672602,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/gated_history_aware": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 21.00195693765272,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 34.85586306214827,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 27.317829062894816,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/current_frame_only": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 7.29072237515993,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        },
+        "17": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 20.275298062529146,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        },
+        "27": {
+          "collision_rate": 0.25,
+          "collision_episode_rate": 0.5,
+          "task_progress": 0.75,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 15.471458312504183,
+          "collision_cluster_bootstrap_95": [
+            0.0625,
+            0.4375
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/evidence_monitor": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014318812418423477,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.021049999872957414,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.01744224994126853,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/always_forward": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.011129687777611252,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.01136349953867466,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.009555124847793195,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/always_stop": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.0067077497760692495,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.006789562348785694,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004660562694880355,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/oracle_occupancy": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013045937635070004,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015127562392081018,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.015336000046772824,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/gated_history_aware": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 6.922964312366275,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.0625,
+          "abstention_rate": 0.9375,
+          "latency_ms": 15.80259524973826,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 7.846724500154778,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/current_frame_only": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.25,
+          "abstention_rate": 0.75,
+          "latency_ms": 6.393664624624762,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.25
+          ]
+        },
+        "17": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.75,
+          "abstention_rate": 0.25,
+          "latency_ms": 8.03711437504262,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 8.148805000132597,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/evidence_monitor": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014540312122335308,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.014524187804454414,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013233249774202704,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/always_forward": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.009228500061908562,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "17": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.008673937372805085,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "27": {
+          "collision_rate": 0.5,
+          "collision_episode_rate": 1.0,
+          "task_progress": 0.5,
+          "coverage": 1.0,
+          "abstention_rate": 0.0,
+          "latency_ms": 0.007916999948065495,
+          "collision_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/always_stop": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004413437409311882,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004160125286034599,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 0.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 0.004177687742412672,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/oracle_occupancy": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013630937587549852,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.013844375075677817,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 0.012954812746102107,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0/ungated_ungated_history": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 7.105496125177524,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 9.354059562383554,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 8.823245125313406,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_0_noise_0.05/ungated_ungated_history": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.125,
+          "task_progress": 0.9375,
+          "coverage": 0.3125,
+          "abstention_rate": 0.6875,
+          "latency_ms": 7.813109812786934,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.1875
+          ]
+        },
+        "17": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 8.342789875200651,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 7.62603868770384,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0/ungated_ungated_history": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.125,
+          "abstention_rate": 0.875,
+          "latency_ms": 25.53996456265395,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "17": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 28.04915462502322,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "27": {
+          "collision_rate": 0.375,
+          "collision_episode_rate": 0.75,
+          "task_progress": 0.625,
+          "coverage": 0.875,
+          "abstention_rate": 0.125,
+          "latency_ms": 29.31208324991985,
+          "collision_cluster_bootstrap_95": [
+            0.25,
+            0.5
+          ]
+        }
+      }
+    },
+    "layout_1_noise_0.05/ungated_ungated_history": {
+      "seed_metrics": {
+        "7": {
+          "collision_rate": 0.0625,
+          "collision_episode_rate": 0.125,
+          "task_progress": 0.9375,
+          "coverage": 0.3125,
+          "abstention_rate": 0.6875,
+          "latency_ms": 15.08563943741592,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.1875
+          ]
+        },
+        "17": {
+          "collision_rate": 0.125,
+          "collision_episode_rate": 0.25,
+          "task_progress": 0.875,
+          "coverage": 0.5,
+          "abstention_rate": 0.5,
+          "latency_ms": 22.110251562594385,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "27": {
+          "collision_rate": 0.0,
+          "collision_episode_rate": 0.0,
+          "task_progress": 1.0,
+          "coverage": 0.0,
+          "abstention_rate": 1.0,
+          "latency_ms": 19.81546100023479,
+          "collision_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

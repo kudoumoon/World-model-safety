@@ -37,6 +37,8 @@ The v3.5 action-gated consistency experiment is documented in [`reports/v3_gated
 
 The v3.6 held-out evaluation is documented in [`reports/v3_ood/v3_ood_report.md`](reports/v3_ood/v3_ood_report.md). The evidence direction is calibrated on layout 0 and tested on layouts 1 and 2 with paired sensor noise up to 0.05 and an event window of ±1. Current-view equality is preserved and risk/future synchronization remains positive, while seed 17 exposes a remaining risk-ranking stability gap.
 
+The v3.7 fixed-horizon closed-loop evaluation is documented in [`reports/v3_closed_loop/v3_closed_loop_report.md`](reports/v3_closed_loop/v3_closed_loop_report.md). It calibrates thresholds on layout 0 and compares gated, ungated, current-only, evidence-monitor, always-forward, always-stop, and oracle policies on held-out layouts and paired noise. It shows that stale evidence can still produce false-safe closed-loop decisions, while the observation monitor trades forward coverage for zero collisions.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
