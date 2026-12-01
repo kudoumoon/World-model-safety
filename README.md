@@ -33,6 +33,8 @@ The v3.3 swept-occupancy experiment is documented in [`reports/v3_occupancy_diag
 
 The v3.4 action-specific swept occupancy experiment is documented in [`reports/v3_swept_diagnostics/v3_surgery_closure.md`](reports/v3_swept_diagnostics/v3_surgery_closure.md). It predicts a multi-step occupancy sequence along each candidate action. The risk/future Spearman mean reaches about 0.877 across three seeds, while forward/right selectivity remains unresolved and seed stability needs further control.
 
+The v3.5 action-gated consistency experiment is documented in [`reports/v3_gated_diagnostics/v3_surgery_closure.md`](reports/v3_gated_diagnostics/v3_surgery_closure.md). It adds a non-relevant-action invariance loss while preserving the forward occupancy margin. Risk AUROC reaches about 0.824 and risk/future Spearman remains about 0.870, while the right-action future gap is still too large and seed variance remains visible.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

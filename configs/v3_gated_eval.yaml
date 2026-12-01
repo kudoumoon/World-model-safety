@@ -1,0 +1,22 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+source_output_dir: reports/v3_gated_models
+output_dir: reports/v3_gated_diagnostics
+stage_name: v3.5 action-gated swept occupancy
+future_summary: swept_occupancy
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+evaluation:
+  test_pairs: 32
+  stale_dwells: [0, 14, 28, 42]
+  bootstrap_samples: 400

@@ -1,0 +1,30 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+init_output_dir: reports/v3_swept_models
+output_dir: reports/v3_gated_models
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+training:
+  train_pairs: 64
+  stale_dwells: [14, 28, 42]
+  candidate_actions: [forward, backward, left, right, rotate_left, rotate_right, stop]
+  batch_size: 16
+  epochs: 6
+  learning_rate: 0.0005
+  risk_epochs: 18
+  risk_learning_rate: 0.001
+  risk_batch_size: 64
+  forward_repeat: 8
+  consistency_weight: 0.5
+  forward_margin_weight: 0.1
+  forward_margin: 0.05
