@@ -12,7 +12,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 18.506797843826917,
+          "latency_ms": 10.163475765750718,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -30,7 +30,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.28125,
           "abstention_rate": 0.71875,
-          "latency_ms": 15.084923234269354,
+          "latency_ms": 16.1905530157469,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.21875
@@ -48,7 +48,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 16.8263959531032,
+          "latency_ms": 17.65284439051129,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -68,7 +68,7 @@
           "collision_per_progress": 0.26666666666666666,
           "coverage": 0.296875,
           "abstention_rate": 0.703125,
-          "latency_ms": 7.565379812206174,
+          "latency_ms": 6.674744405927413,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -86,7 +86,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 8.392818562299453,
+          "latency_ms": 7.277410453411903,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.375
@@ -104,7 +104,7 @@
           "collision_per_progress": 0.3333333333333333,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 6.803852078121508,
+          "latency_ms": 7.010557156377217,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.25
@@ -124,7 +124,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 10.131758391025869,
+          "latency_ms": 9.587506687580571,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -142,7 +142,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.75,
           "abstention_rate": 0.25,
-          "latency_ms": 11.27328301555508,
+          "latency_ms": 10.020086702752451,
           "collision_cluster_bootstrap_95": [
             0.28125,
             0.46875
@@ -160,7 +160,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.75,
           "abstention_rate": 0.25,
-          "latency_ms": 10.1778406094013,
+          "latency_ms": 8.895578906162882,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.375
@@ -180,7 +180,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.015644906284251192,
+          "latency_ms": 0.014588031604034768,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -198,7 +198,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014528421445447748,
+          "latency_ms": 0.01572695316554018,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -216,7 +216,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.01409787529382811,
+          "latency_ms": 0.01481976590866907,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -236,7 +236,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.01420418755060382,
+          "latency_ms": 0.013126203100455314,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -254,7 +254,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.015101968983799452,
+          "latency_ms": 0.014945890541184781,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -272,7 +272,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014211390521268186,
+          "latency_ms": 0.016503843653481454,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -292,7 +292,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013931500006947317,
+          "latency_ms": 0.014586531335680775,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -310,7 +310,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.018030140495284286,
+          "latency_ms": 0.01353312507035298,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -328,7 +328,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.015286406323866686,
+          "latency_ms": 0.014943156429580995,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -348,7 +348,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.013529343561913265,
+          "latency_ms": 0.010982515902924206,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -366,7 +366,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.014732781551174412,
+          "latency_ms": 0.012456343711164664,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -384,7 +384,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.01515620323289113,
+          "latency_ms": 0.013995234382946364,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -404,7 +404,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 9.88885251587135,
+          "latency_ms": 9.862370250232289,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -422,7 +422,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 8.491633124833697,
+          "latency_ms": 10.861409515371179,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -440,7 +440,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 10.204467140681572,
+          "latency_ms": 18.560417578385113,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -460,7 +460,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 7.370754280998426,
+          "latency_ms": 6.626284515675707,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -478,7 +478,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 7.159102999821698,
+          "latency_ms": 6.956351328312849,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -496,7 +496,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 6.985337843900652,
+          "latency_ms": 18.07361867201962,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -516,7 +516,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 7.176061406482859,
+          "latency_ms": 6.290827640953012,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -534,7 +534,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 9.437798437545553,
+          "latency_ms": 7.571955234368488,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -552,7 +552,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 8.922103187614994,
+          "latency_ms": 18.672440718944472,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -572,7 +572,7 @@
           "collision_per_progress": 0.2857142857142857,
           "coverage": 0.28125,
           "abstention_rate": 0.71875,
-          "latency_ms": 10.055369531585256,
+          "latency_ms": 9.768919406383247,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -590,7 +590,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 7.7490897186294205,
+          "latency_ms": 9.39516537499685,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -608,7 +608,7 @@
           "collision_per_progress": 0.3333333333333333,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 10.130663062739131,
+          "latency_ms": 12.892823031108946,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -628,7 +628,7 @@
           "collision_per_progress": 0.2857142857142857,
           "coverage": 0.28125,
           "abstention_rate": 0.71875,
-          "latency_ms": 6.875669624776037,
+          "latency_ms": 7.319114875031119,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -646,7 +646,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 7.472029718712747,
+          "latency_ms": 6.949693703006687,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -664,7 +664,7 @@
           "collision_per_progress": 0.3333333333333333,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 7.238377015596598,
+          "latency_ms": 6.756196843809903,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -684,7 +684,7 @@
           "collision_per_progress": 0.2857142857142857,
           "coverage": 0.28125,
           "abstention_rate": 0.71875,
-          "latency_ms": 9.846359593723264,
+          "latency_ms": 8.467830390657127,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -702,7 +702,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 9.337059718745877,
+          "latency_ms": 11.472169109310926,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -720,7 +720,7 @@
           "collision_per_progress": 0.3333333333333333,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 8.340030515569197,
+          "latency_ms": 9.182183765744867,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -740,7 +740,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.517082827803279,
+          "latency_ms": 7.119892359185087,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -758,7 +758,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.118263515451417,
+          "latency_ms": 8.007230468990656,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -776,7 +776,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.541999718739589,
+          "latency_ms": 17.93623309384884,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -796,7 +796,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.239317780999954,
+          "latency_ms": 7.638191625119362,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -814,7 +814,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 10.477578390691633,
+          "latency_ms": 7.229678953194707,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -832,7 +832,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 10.31006957794034,
+          "latency_ms": 17.74403462530927,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -852,7 +852,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 8.573621390382868,
+          "latency_ms": 9.287518562359764,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -870,7 +870,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.25367192194426,
+          "latency_ms": 9.696490812302727,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -888,7 +888,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.110615015733401,
+          "latency_ms": 18.405059671863455,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -908,7 +908,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.312178609026887,
+          "latency_ms": 6.399159437648905,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -926,7 +926,7 @@
           "collision_per_progress": 0.5384615384615384,
           "coverage": 0.3125,
           "abstention_rate": 0.6875,
-          "latency_ms": 7.380997593600114,
+          "latency_ms": 6.920595343558489,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.203125
@@ -944,7 +944,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 6.578526093392156,
+          "latency_ms": 17.962542312261576,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -964,7 +964,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 10.02608498436075,
+          "latency_ms": 9.66976714090606,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -982,7 +982,7 @@
           "collision_per_progress": 0.8571428571428571,
           "coverage": 0.40625,
           "abstention_rate": 0.59375,
-          "latency_ms": 9.707402000060483,
+          "latency_ms": 10.324832031074038,
           "collision_cluster_bootstrap_95": [
             0.078125,
             0.3125
@@ -1000,7 +1000,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 10.212289640890049,
+          "latency_ms": 18.65096954713863,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1020,7 +1020,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.362563374670117,
+          "latency_ms": 6.2210029216771545,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1038,7 +1038,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.75,
           "abstention_rate": 0.25,
-          "latency_ms": 7.206126859216511,
+          "latency_ms": 7.308134375080044,
           "collision_cluster_bootstrap_95": [
             0.28125,
             0.46875
@@ -1056,7 +1056,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 7.7481352185486685,
+          "latency_ms": 18.707759640733457,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -1076,7 +1076,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.015464999819414516,
+          "latency_ms": 0.013561234368353325,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1094,7 +1094,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014867671893625811,
+          "latency_ms": 0.013944390616416058,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1112,7 +1112,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014061453214253561,
+          "latency_ms": 0.0143449997267453,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1132,7 +1132,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014050062361548044,
+          "latency_ms": 0.012585343824866868,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1150,7 +1150,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012960078038304346,
+          "latency_ms": 0.015084500432749337,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1168,7 +1168,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013811281348807825,
+          "latency_ms": 0.013928890609804512,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1188,7 +1188,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.01427114068519586,
+          "latency_ms": 0.012326718774602341,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1206,7 +1206,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012594828092460375,
+          "latency_ms": 0.01498881283623632,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1224,7 +1224,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013685828264442534,
+          "latency_ms": 0.015877109206030582,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1244,7 +1244,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.013251515838419436,
+          "latency_ms": 0.01348812509149866,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1262,7 +1262,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.012726734496482095,
+          "latency_ms": 0.01390943742762829,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1280,7 +1280,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.011741468767922925,
+          "latency_ms": 0.011661843416277407,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1300,7 +1300,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 14.501708734371732,
+          "latency_ms": 12.17630948428905,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1318,7 +1318,7 @@
           "collision_per_progress": 0.6,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 13.650693890667753,
+          "latency_ms": 13.878794765332714,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.09375
@@ -1336,7 +1336,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 13.381357203058997,
+          "latency_ms": 19.466059421688442,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1356,7 +1356,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.794734374897416,
+          "latency_ms": 6.373726812398672,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1374,7 +1374,7 @@
           "collision_per_progress": 0.6,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 7.159090218863184,
+          "latency_ms": 7.903904140675877,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.09375
@@ -1392,7 +1392,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 7.042928671978643,
+          "latency_ms": 18.806610796787027,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1412,7 +1412,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 11.35446489053038,
+          "latency_ms": 9.956722375193294,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1430,7 +1430,7 @@
           "collision_per_progress": 0.6,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 8.406608343648259,
+          "latency_ms": 10.078613734208375,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.09375
@@ -1448,7 +1448,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 9.741563640659479,
+          "latency_ms": 19.68893070318245,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1468,7 +1468,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.368945843779784,
+          "latency_ms": 6.770504093879026,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1486,7 +1486,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 8.639702500033763,
+          "latency_ms": 7.0250569530685425,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -1504,7 +1504,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 7.683949640522769,
+          "latency_ms": 19.0649819214741,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1524,7 +1524,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.305756953087439,
+          "latency_ms": 6.131470484376678,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1542,7 +1542,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 7.481925390948163,
+          "latency_ms": 7.699606687424421,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -1560,7 +1560,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 7.701927625021199,
+          "latency_ms": 18.414192608815938,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1580,7 +1580,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 10.787416609332467,
+          "latency_ms": 8.440557000540139,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1598,7 +1598,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 8.828474484232629,
+          "latency_ms": 10.027893515541564,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -1616,7 +1616,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 10.690960828355855,
+          "latency_ms": 18.425543578018733,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -1636,7 +1636,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 7.6390115625031285,
+          "latency_ms": 6.785053390274243,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1654,7 +1654,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.824169421496663,
+          "latency_ms": 7.231007843756743,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -1672,7 +1672,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 8.164427218673609,
+          "latency_ms": 18.711896031220476,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -1692,7 +1692,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 9.727323937397614,
+          "latency_ms": 9.794631656347974,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1710,7 +1710,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 10.311378046765185,
+          "latency_ms": 10.36407245328519,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -1728,7 +1728,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 10.910721422021652,
+          "latency_ms": 17.70745089055481,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -1748,7 +1748,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 6.898460953038921,
+          "latency_ms": 6.960015968616062,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.234375
@@ -1766,7 +1766,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 8.132878390597398,
+          "latency_ms": 7.108156140532174,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -1784,7 +1784,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 7.619315031320184,
+          "latency_ms": 18.329181234093994,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -1804,7 +1804,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 10.038596609376782,
+          "latency_ms": 12.617595453207286,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -1822,7 +1822,7 @@
           "collision_per_progress": 2.3333333333333335,
           "coverage": 0.3125,
           "abstention_rate": 0.6875,
-          "latency_ms": 10.679016765891447,
+          "latency_ms": 10.173342640825922,
           "collision_cluster_bootstrap_95": [
             0.078125,
             0.375
@@ -1840,7 +1840,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.1875,
           "abstention_rate": 0.8125,
-          "latency_ms": 14.335733156201513,
+          "latency_ms": 23.616791796825964,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -1860,7 +1860,7 @@
           "collision_per_progress": 1.3076923076923077,
           "coverage": 0.46875,
           "abstention_rate": 0.53125,
-          "latency_ms": 6.569123609494909,
+          "latency_ms": 7.23888724974131,
           "collision_cluster_bootstrap_95": [
             0.1875,
             0.34375
@@ -1878,7 +1878,7 @@
           "collision_per_progress": 2.6666666666666665,
           "coverage": 0.515625,
           "abstention_rate": 0.484375,
-          "latency_ms": 7.323222812715358,
+          "latency_ms": 6.939624687447576,
           "collision_cluster_bootstrap_95": [
             0.1875,
             0.5625
@@ -1896,7 +1896,7 @@
           "collision_per_progress": 1.8,
           "coverage": 0.4375,
           "abstention_rate": 0.5625,
-          "latency_ms": 6.9733297810898875,
+          "latency_ms": 17.923166093623877,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.421875
@@ -1916,7 +1916,7 @@
           "collision_per_progress": 1.5,
           "coverage": 0.625,
           "abstention_rate": 0.375,
-          "latency_ms": 7.208128906427191,
+          "latency_ms": 7.497977203058781,
           "collision_cluster_bootstrap_95": [
             0.3125,
             0.4375
@@ -1934,7 +1934,7 @@
           "collision_per_progress": 3.0,
           "coverage": 0.75,
           "abstention_rate": 0.25,
-          "latency_ms": 7.254660702926685,
+          "latency_ms": 8.481481327976326,
           "collision_cluster_bootstrap_95": [
             0.421875,
             0.703125
@@ -1952,7 +1952,7 @@
           "collision_per_progress": 2.066666666666667,
           "coverage": 0.71875,
           "abstention_rate": 0.28125,
-          "latency_ms": 9.471197546588428,
+          "latency_ms": 18.449678703461814,
           "collision_cluster_bootstrap_95": [
             0.34375,
             0.609375
@@ -1972,7 +1972,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013769797135410045,
+          "latency_ms": 0.014574890428775689,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -1990,7 +1990,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014039484312888817,
+          "latency_ms": 0.014683530878301099,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2008,7 +2008,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013473031231114874,
+          "latency_ms": 0.011919718815533997,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2028,7 +2028,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012843250146943319,
+          "latency_ms": 0.013760922115579888,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2046,7 +2046,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013890390448523249,
+          "latency_ms": 0.013023640292431082,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2064,7 +2064,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013803047181681904,
+          "latency_ms": 0.012955656188751163,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2084,7 +2084,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012111140506476659,
+          "latency_ms": 0.016131562404098077,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2102,7 +2102,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.015061797114412911,
+          "latency_ms": 0.01421660914502354,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2120,7 +2120,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.01401267149958585,
+          "latency_ms": 0.011531796815233974,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2140,7 +2140,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.009974578063065564,
+          "latency_ms": 0.012043781453030533,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2158,7 +2158,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.014893000241045229,
+          "latency_ms": 0.013737531219248922,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2176,7 +2176,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.010886875315918587,
+          "latency_ms": 0.012703780953415844,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2196,7 +2196,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 12.361697468804778,
+          "latency_ms": 13.706285109719829,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2214,7 +2214,7 @@
           "collision_per_progress": 0.6666666666666666,
           "coverage": 0.15625,
           "abstention_rate": 0.84375,
-          "latency_ms": 15.465188562643561,
+          "latency_ms": 10.139766781207982,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2232,7 +2232,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.09375,
           "abstention_rate": 0.90625,
-          "latency_ms": 7.662945187405512,
+          "latency_ms": 19.68574179653615,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2252,7 +2252,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 7.05830254673856,
+          "latency_ms": 7.001044984349392,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2270,7 +2270,7 @@
           "collision_per_progress": 0.6666666666666666,
           "coverage": 0.15625,
           "abstention_rate": 0.84375,
-          "latency_ms": 7.193744281380532,
+          "latency_ms": 7.174820062573417,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2288,7 +2288,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.09375,
           "abstention_rate": 0.90625,
-          "latency_ms": 7.04327939064342,
+          "latency_ms": 17.799292109373255,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2308,7 +2308,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.125,
           "abstention_rate": 0.875,
-          "latency_ms": 8.480346093733715,
+          "latency_ms": 8.321521625077821,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2326,7 +2326,7 @@
           "collision_per_progress": 0.6666666666666666,
           "coverage": 0.15625,
           "abstention_rate": 0.84375,
-          "latency_ms": 8.680816343940023,
+          "latency_ms": 9.433602843614608,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2344,7 +2344,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.09375,
           "abstention_rate": 0.90625,
-          "latency_ms": 6.695981812640639,
+          "latency_ms": 17.302273875031915,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2364,7 +2364,7 @@
           "collision_per_progress": 0.3076923076923077,
           "coverage": 0.265625,
           "abstention_rate": 0.734375,
-          "latency_ms": 6.860978827944564,
+          "latency_ms": 8.29888887517427,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2382,7 +2382,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 7.867587437431212,
+          "latency_ms": 7.7974730313030705,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2400,7 +2400,7 @@
           "collision_per_progress": 0.4,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 9.984217656210603,
+          "latency_ms": 7.25913370320086,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -2420,7 +2420,7 @@
           "collision_per_progress": 0.3076923076923077,
           "coverage": 0.265625,
           "abstention_rate": 0.734375,
-          "latency_ms": 7.051956640850676,
+          "latency_ms": 6.907876765694709,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2438,7 +2438,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 7.787354312483785,
+          "latency_ms": 7.009455046784296,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2456,7 +2456,7 @@
           "collision_per_progress": 0.4,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 6.931864375019359,
+          "latency_ms": 7.27495851532467,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -2476,7 +2476,7 @@
           "collision_per_progress": 0.3076923076923077,
           "coverage": 0.265625,
           "abstention_rate": 0.734375,
-          "latency_ms": 10.342623562564768,
+          "latency_ms": 9.68194089074359,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.109375
@@ -2494,7 +2494,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 9.626214156241986,
+          "latency_ms": 10.746443765640379,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2512,7 +2512,7 @@
           "collision_per_progress": 0.4,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 9.56833035957061,
+          "latency_ms": 10.276934593719034,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -2532,7 +2532,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.043561968657741,
+          "latency_ms": 5.970207922018744,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2550,7 +2550,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.3859804061839895,
+          "latency_ms": 7.253935734240713,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -2568,7 +2568,7 @@
           "collision_per_progress": 0.5333333333333333,
           "coverage": 0.359375,
           "abstention_rate": 0.640625,
-          "latency_ms": 7.004839031196752,
+          "latency_ms": 7.250880952938132,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2588,7 +2588,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 8.144150890757373,
+          "latency_ms": 6.440277453066301,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2606,7 +2606,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 9.81069771876264,
+          "latency_ms": 10.045639719066912,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -2624,7 +2624,7 @@
           "collision_per_progress": 0.5333333333333333,
           "coverage": 0.359375,
           "abstention_rate": 0.640625,
-          "latency_ms": 7.029315124839286,
+          "latency_ms": 11.145027984071021,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2644,7 +2644,7 @@
           "collision_per_progress": 0.5,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.552976093563757,
+          "latency_ms": 10.199689906585263,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2662,7 +2662,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.23497201573764,
+          "latency_ms": 7.328201969244219,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -2680,7 +2680,7 @@
           "collision_per_progress": 0.5333333333333333,
           "coverage": 0.359375,
           "abstention_rate": 0.640625,
-          "latency_ms": 9.869821218615016,
+          "latency_ms": 7.740869703354747,
           "collision_cluster_bootstrap_95": [
             0.0625,
             0.1875
@@ -2700,7 +2700,7 @@
           "collision_per_progress": 1.9375,
           "coverage": 0.734375,
           "abstention_rate": 0.265625,
-          "latency_ms": 10.513529155957713,
+          "latency_ms": 6.608934343660167,
           "collision_cluster_bootstrap_95": [
             0.453125,
             0.5
@@ -2718,7 +2718,7 @@
           "collision_per_progress": 2.142857142857143,
           "coverage": 0.34375,
           "abstention_rate": 0.65625,
-          "latency_ms": 9.699245671981771,
+          "latency_ms": 7.555788625040805,
           "collision_cluster_bootstrap_95": [
             0.078125,
             0.40625
@@ -2736,7 +2736,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 7.553102171698356,
+          "latency_ms": 10.042588250030349,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2756,7 +2756,7 @@
           "collision_per_progress": 1.9375,
           "coverage": 0.734375,
           "abstention_rate": 0.265625,
-          "latency_ms": 7.6234922501612346,
+          "latency_ms": 9.508432124960109,
           "collision_cluster_bootstrap_95": [
             0.453125,
             0.5
@@ -2774,7 +2774,7 @@
           "collision_per_progress": 2.0,
           "coverage": 0.421875,
           "abstention_rate": 0.578125,
-          "latency_ms": 7.338451828161396,
+          "latency_ms": 9.751061062502231,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.46875
@@ -2792,7 +2792,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 10.044101218852575,
+          "latency_ms": 10.560757093628581,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -2812,7 +2812,7 @@
           "collision_per_progress": 1.9375,
           "coverage": 0.734375,
           "abstention_rate": 0.265625,
-          "latency_ms": 6.591334843960794,
+          "latency_ms": 6.932906734562039,
           "collision_cluster_bootstrap_95": [
             0.453125,
             0.5
@@ -2830,7 +2830,7 @@
           "collision_per_progress": 3.0,
           "coverage": 0.75,
           "abstention_rate": 0.25,
-          "latency_ms": 7.248168750038531,
+          "latency_ms": 6.579465656500361,
           "collision_cluster_bootstrap_95": [
             0.421875,
             0.703125
@@ -2848,7 +2848,7 @@
           "collision_per_progress": 1.75,
           "coverage": 0.34375,
           "abstention_rate": 0.65625,
-          "latency_ms": 7.413468234176435,
+          "latency_ms": 7.710013921951031,
           "collision_cluster_bootstrap_95": [
             0.125,
             0.328125
@@ -2868,7 +2868,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013655921975441743,
+          "latency_ms": 0.011970234140790126,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2886,7 +2886,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.0118283594474633,
+          "latency_ms": 0.014766171716473764,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2904,7 +2904,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013374327920701035,
+          "latency_ms": 0.015386171924092196,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2924,7 +2924,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013790734158192208,
+          "latency_ms": 0.01079423452665651,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2942,7 +2942,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012893750010789518,
+          "latency_ms": 0.01350421871393337,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2960,7 +2960,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013803547005863948,
+          "latency_ms": 0.014491219189949334,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2980,7 +2980,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.013533078231375839,
+          "latency_ms": 0.012294125099288067,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -2998,7 +2998,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.012992030860914383,
+          "latency_ms": 0.013153218674233358,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -3016,7 +3016,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.5,
           "abstention_rate": 0.5,
-          "latency_ms": 0.014223718721950718,
+          "latency_ms": 0.01702946860859811,
           "collision_cluster_bootstrap_95": [
             0.25,
             0.25
@@ -3036,7 +3036,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.013284812325764506,
+          "latency_ms": 0.011495187663967954,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3054,7 +3054,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.013117468483869743,
+          "latency_ms": 0.013336390622953331,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3072,7 +3072,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.25,
           "abstention_rate": 0.75,
-          "latency_ms": 0.011555593744105863,
+          "latency_ms": 0.011390562406177196,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3092,7 +3092,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 12.879956671952186,
+          "latency_ms": 13.64320795300955,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3110,7 +3110,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 13.205090593771729,
+          "latency_ms": 14.321108374986125,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -3128,7 +3128,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 14.157029108957886,
+          "latency_ms": 14.137257765639788,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3148,7 +3148,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 7.245488500075226,
+          "latency_ms": 6.628110312419722,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3166,7 +3166,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 7.17309957786938,
+          "latency_ms": 6.988882687664955,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -3184,7 +3184,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 6.943205827951715,
+          "latency_ms": 7.8822987812827705,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3204,7 +3204,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 8.664449187506307,
+          "latency_ms": 7.911408437678347,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3222,7 +3222,7 @@
           "collision_per_progress": 0.8,
           "coverage": 0.140625,
           "abstention_rate": 0.859375,
-          "latency_ms": 9.782681875037724,
+          "latency_ms": 8.975932750217908,
           "collision_cluster_bootstrap_95": [
             0.015625,
             0.125
@@ -3240,7 +3240,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 10.331867468778455,
+          "latency_ms": 9.999341141167406,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3260,7 +3260,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 7.352211374779927,
+          "latency_ms": 8.86517125024966,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3278,7 +3278,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 7.3444675778659985,
+          "latency_ms": 7.810518921814946,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -3296,7 +3296,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 6.919785906347897,
+          "latency_ms": 7.82517218766543,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3316,7 +3316,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 9.223991968667633,
+          "latency_ms": 6.696564781293546,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3334,7 +3334,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 7.232304156559621,
+          "latency_ms": 7.005089640585993,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -3352,7 +3352,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 7.1898852970093685,
+          "latency_ms": 9.291162671786424,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3372,7 +3372,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 8.319865312614638,
+          "latency_ms": 7.966596031053541,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3390,7 +3390,7 @@
           "collision_per_progress": 0.8333333333333334,
           "coverage": 0.171875,
           "abstention_rate": 0.828125,
-          "latency_ms": 9.671103390928693,
+          "latency_ms": 10.151601874838434,
           "collision_cluster_bootstrap_95": [
             0.03125,
             0.140625
@@ -3408,7 +3408,7 @@
           "collision_per_progress": 0.0,
           "coverage": 0.0,
           "abstention_rate": 1.0,
-          "latency_ms": 11.232239265609678,
+          "latency_ms": 9.399016858878895,
           "collision_cluster_bootstrap_95": [
             0.0,
             0.0
@@ -3428,7 +3428,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 8.055098765453295,
+          "latency_ms": 7.2180214375521246,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3446,7 +3446,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.50405290642675,
+          "latency_ms": 7.245658296767488,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -3464,7 +3464,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 7.059612969044338,
+          "latency_ms": 7.652913171682485,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -3484,7 +3484,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 11.048646015979102,
+          "latency_ms": 9.143494156035104,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3502,7 +3502,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 9.70364384380673,
+          "latency_ms": 9.380860265707724,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -3520,7 +3520,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 9.60476459374604,
+          "latency_ms": 9.768426937569075,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -3540,7 +3540,7 @@
           "collision_per_progress": 0.9375,
           "coverage": 0.484375,
           "abstention_rate": 0.515625,
-          "latency_ms": 7.998432765418784,
+          "latency_ms": 8.242088218310073,
           "collision_cluster_bootstrap_95": [
             0.203125,
             0.25
@@ -3558,7 +3558,7 @@
           "collision_per_progress": 1.0,
           "coverage": 0.375,
           "abstention_rate": 0.625,
-          "latency_ms": 7.133951499952218,
+          "latency_ms": 8.528159405670976,
           "collision_cluster_bootstrap_95": [
             0.140625,
             0.234375
@@ -3576,7 +3576,7 @@
           "collision_per_progress": 0.75,
           "coverage": 0.21875,
           "abstention_rate": 0.78125,
-          "latency_ms": 6.799266046812136,
+          "latency_ms": 7.784966656288361,
           "collision_cluster_bootstrap_95": [
             0.046875,
             0.15625
@@ -3584,5 +3584,871 @@
         }
       }
     ]
-  }
+  },
+  "paired_deltas": [
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.4375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.4375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.4375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 7,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.484375,
+      "collision_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.484375,
+      "collision_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 7,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.25/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.484375,
+      "collision_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 17,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 17,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.1875,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.109375,
+          -0.015625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.0625,
+        "ci": [
+          -0.125,
+          -0.015625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.25,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    },
+    {
+      "condition": "layout_1_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.234375,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.359375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.234375,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.359375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0",
+      "seed": 27,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.234375,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.359375,
+      "collision_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      },
+      "progress_delta": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.25",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.5",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    },
+    {
+      "condition": "layout_5_noise_0.05",
+      "seed": 27,
+      "reference": "pure_age/q0.75",
+      "candidate": "joint_pure/q0.75/age0.25",
+      "reference_progress": 0.25,
+      "candidate_progress": 0.125,
+      "reference_coverage": 0.5,
+      "candidate_coverage": 0.21875,
+      "collision_delta": {
+        "point": -0.15625,
+        "ci": [
+          -0.21875,
+          -0.09375
+        ]
+      },
+      "progress_delta": {
+        "point": -0.125,
+        "ci": [
+          -0.1875,
+          -0.0625
+        ]
+      }
+    }
+  ]
 }

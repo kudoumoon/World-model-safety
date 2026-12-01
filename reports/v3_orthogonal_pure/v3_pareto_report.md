@@ -198,3 +198,44 @@ All policies use the same physically executed pairs. pure_risk uses hidden risk 
 | layout_5_noise_0.05/joint_pure/q0.75/age0.75 | 27 | 0.75 | 0.75 | 0.094 | 0.125 | 0.219 | 0.781 | 0.750 | [0.047, 0.156] |
 
 The table is an empirical Pareto surface. Matching coverage or progress must be done across rows with the same layout, noise, and seed.
+
+## Paired nearest operating points
+
+| condition | seed | reference | candidate | reference progress | candidate progress | reference coverage | candidate coverage | collision delta | CI |
+|---|---:|---|---|---:|---:|---:|---:|---:|---:|
+| layout_1_noise_0 | 7 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0 | 7 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0 | 7 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0.05 | 7 | pure_age/q0.25 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.438 | -0.062 | [-0.125, -0.016] |
+| layout_1_noise_0.05 | 7 | pure_age/q0.5 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.438 | -0.062 | [-0.125, -0.016] |
+| layout_1_noise_0.05 | 7 | pure_age/q0.75 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.438 | -0.062 | [-0.125, -0.016] |
+| layout_5_noise_0 | 7 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0 | 7 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0 | 7 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0.05 | 7 | pure_age/q0.25 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.484 | -0.016 | [-0.047, 0.000] |
+| layout_5_noise_0.05 | 7 | pure_age/q0.5 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.484 | -0.016 | [-0.047, 0.000] |
+| layout_5_noise_0.05 | 7 | pure_age/q0.75 | joint_pure/q0.25/age0.25 | 0.250 | 0.250 | 0.500 | 0.484 | -0.016 | [-0.047, 0.000] |
+| layout_1_noise_0 | 17 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0 | 17 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0 | 17 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0.05 | 17 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0.05 | 17 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0.05 | 17 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0 | 17 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0 | 17 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0 | 17 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0.05 | 17 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0.05 | 17 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_5_noise_0.05 | 17 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.188 | 0.500 | 0.375 | -0.062 | [-0.109, -0.016] |
+| layout_1_noise_0 | 27 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0 | 27 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0 | 27 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.250 | 0.500 | 0.375 | -0.125 | [-0.188, -0.062] |
+| layout_1_noise_0.05 | 27 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |
+| layout_1_noise_0.05 | 27 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |
+| layout_1_noise_0.05 | 27 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |
+| layout_5_noise_0 | 27 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.234 | 0.500 | 0.359 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0 | 27 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.234 | 0.500 | 0.359 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0 | 27 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.234 | 0.500 | 0.359 | -0.125 | [-0.188, -0.062] |
+| layout_5_noise_0.05 | 27 | pure_age/q0.25 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |
+| layout_5_noise_0.05 | 27 | pure_age/q0.5 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |
+| layout_5_noise_0.05 | 27 | pure_age/q0.75 | joint_pure/q0.75/age0.25 | 0.250 | 0.125 | 0.500 | 0.219 | -0.156 | [-0.219, -0.094] |

@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 from collections import defaultdict
 from typing import Dict, List
 
@@ -15,6 +16,34 @@ from .physical_dataset import generate_physical_pairs
 from .runtime import resolve_device
 from .v3_diagnostics import load_config, load_models
 import torch
+
+
+def _paired_delta_interval(left_rows: List[dict], right_rows: List[dict],
+                           key: str, samples: int, seed: int) -> dict:
+    left = defaultdict(list)
+    right = defaultdict(list)
+    for row in left_rows:
+        left[int(row["episode"])].append(float(row[key]))
+    for row in right_rows:
+        right[int(row["episode"])].append(float(row[key]))
+    episodes = sorted(set(left).intersection(right))
+    if not episodes:
+        return {"point": 0.0, "ci": [0.0, 0.0]}
+
+    def mean_for(groups, selected):
+        values = [value for episode in selected for value in groups[episode]]
+        return sum(values) / max(1, len(values))
+
+    point = mean_for(right, episodes) - mean_for(left, episodes)
+    rng = random.Random(seed)
+    values = []
+    for _ in range(max(1, samples)):
+        selected = [rng.choice(episodes) for _ in episodes]
+        values.append(mean_for(right, selected) - mean_for(left, selected))
+    values.sort()
+    return {"point": point,
+            "ci": [values[int(0.025 * (len(values) - 1))],
+                   values[int(0.975 * (len(values) - 1))]]}
 
 
 def _calibration_pairs(config: dict, seed: int):
@@ -38,6 +67,7 @@ def evaluate(config: dict) -> dict:
     risk_coverages = [float(v) for v in config["evaluation"]["risk_coverages"]]
     age_quantiles = [float(v) for v in config["evaluation"]["age_quantiles"]]
     policies: Dict[str, List[dict]] = defaultdict(list)
+    paired_deltas: List[dict] = []
     for model_seed in config["seeds"]:
         source = os.path.join(str(config["source_output_dir"]), f"seed_{model_seed}")
         model, history_head, current_head, _ = load_models(config, source, device)
@@ -61,6 +91,7 @@ def evaluate(config: dict) -> dict:
             for noise in config["evaluation"]["noise_stds"]:
                 noisy_pairs = paired_noise(pairs, float(noise), int(model_seed) + 5000)
                 condition = f"layout_{layout}_noise_{float(noise):g}"
+                raw_condition: Dict[str, List[dict]] = {}
                 for q, threshold_info in risk_thresholds.items():
                     history_threshold, current_threshold, history_tie, current_tie = threshold_info
                     rows = []
@@ -73,6 +104,7 @@ def evaluate(config: dict) -> dict:
                         "seed": int(model_seed), "coverage_target": q,
                         "age_quantile": None, "metrics": summarize(
                             rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
+                    raw_condition[f"risk/{q:g}"] = rows
                 for q, age_threshold in age_thresholds.items():
                     rows = []
                     for pair in noisy_pairs:
@@ -85,6 +117,7 @@ def evaluate(config: dict) -> dict:
                         "seed": int(model_seed), "coverage_target": None,
                         "age_quantile": q, "metrics": summarize(
                             rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
+                    raw_condition[f"age/{q:g}"] = rows
                 rows = []
                 for pair in noisy_pairs:
                     rows.extend(simulate(
@@ -96,6 +129,8 @@ def evaluate(config: dict) -> dict:
                     "seed": int(model_seed), "coverage_target": None,
                     "age_quantile": None, "metrics": summarize(
                         rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
+                raw_condition["support"] = rows
+                joint_rows = {}
                 for risk_q, threshold_info in risk_thresholds.items():
                     for age_q, age_threshold in age_thresholds.items():
                         history_threshold, current_threshold, history_tie, current_tie = threshold_info
@@ -109,8 +144,37 @@ def evaluate(config: dict) -> dict:
                             "seed": int(model_seed), "coverage_target": risk_q,
                             "age_quantile": age_q, "metrics": summarize(
                                 rows, int(config["evaluation"]["bootstrap_samples"]), int(model_seed))})
-    result = {"policies": policies}
-    serializable = {"policies": dict(policies)}
+                        joint_rows[(risk_q, age_q)] = rows
+                for age_q in age_quantiles:
+                    reference = raw_condition[f"age/{age_q:g}"]
+                    reference_metrics = next(
+                        entry["metrics"] for entry in policies[f"{condition}/pure_age/q{age_q:g}"]
+                        if entry["seed"] == int(model_seed))
+                    candidate = min(
+                        joint_rows.items(),
+                        key=lambda item: abs(summarize(item[1], 1, int(model_seed))["task_progress"]
+                                             - reference_metrics["task_progress"])
+                        + abs(summarize(item[1], 1, int(model_seed))["coverage"]
+                              - reference_metrics["coverage"]))
+                    risk_q, joint_age_q = candidate[0]
+                    joint = candidate[1]
+                    paired_deltas.append({
+                        "condition": condition, "seed": int(model_seed),
+                        "reference": f"pure_age/q{age_q:g}",
+                        "candidate": f"joint_pure/q{risk_q:g}/age{joint_age_q:g}",
+                        "reference_progress": reference_metrics["task_progress"],
+                        "candidate_progress": summarize(joint, 1, int(model_seed))["task_progress"],
+                        "reference_coverage": reference_metrics["coverage"],
+                        "candidate_coverage": summarize(joint, 1, int(model_seed))["coverage"],
+                        "collision_delta": _paired_delta_interval(
+                            reference, joint, "collision",
+                            int(config["evaluation"]["bootstrap_samples"]), int(model_seed) + 11),
+                        "progress_delta": _paired_delta_interval(
+                            reference, joint, "progress",
+                            int(config["evaluation"]["bootstrap_samples"]), int(model_seed) + 12),
+                    })
+    result = {"policies": policies, "paired_deltas": paired_deltas}
+    serializable = {"policies": dict(policies), "paired_deltas": paired_deltas}
     with open(os.path.join(output_dir, "v3_pareto_metrics.json"), "w", encoding="utf-8") as handle:
         json.dump(serializable, handle, indent=2)
     write_report(serializable, os.path.join(output_dir, "v3_pareto_report.md"))
@@ -118,7 +182,7 @@ def evaluate(config: dict) -> dict:
 
 
 def write_report(result: dict, path: str) -> None:
-    lines = ["# v3.15 orthogonal safety policy comparison", "",
+    lines = ["# v3.17 orthogonal safety policy comparison", "",
              "All policies use the same physically executed pairs. pure_risk uses hidden risk to forward or stop, pure_age uses only evidence age to forward or stop, support_only uses only observation-derived support to forward or stop, and joint_pure requires both age and hidden risk and stops otherwise.",
              "", "| policy | seed | target risk coverage | age quantile | collision | progress | coverage | abstention | collision/progress | cluster CI |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for key, entries in result["policies"].items():
@@ -128,7 +192,14 @@ def write_report(result: dict, path: str) -> None:
             lines.append(f"| {key} | {entry['seed']} | {entry['coverage_target']} | {entry['age_quantile']} | "
                          f"{m['collision_rate']:.3f} | {m['task_progress']:.3f} | {m['coverage']:.3f} | "
                          f"{m['abstention_rate']:.3f} | {m['collision_per_progress']:.3f} | [{ci[0]:.3f}, {ci[1]:.3f}] |")
-    lines += ["", "The table is an empirical Pareto surface. Matching coverage or progress must be done across rows with the same layout, noise, and seed.", ""]
+    lines += ["", "The table is an empirical Pareto surface. Matching coverage or progress must be done across rows with the same layout, noise, and seed.", "", "## Paired nearest operating points", "", "| condition | seed | reference | candidate | reference progress | candidate progress | reference coverage | candidate coverage | collision delta | CI |", "|---|---:|---|---|---:|---:|---:|---:|---:|---:|"]
+    for entry in result.get("paired_deltas", []):
+        delta = entry["collision_delta"]
+        lines.append(f"| {entry['condition']} | {entry['seed']} | {entry['reference']} | {entry['candidate']} | "
+                     f"{entry['reference_progress']:.3f} | {entry['candidate_progress']:.3f} | "
+                     f"{entry['reference_coverage']:.3f} | {entry['candidate_coverage']:.3f} | "
+                     f"{delta['point']:.3f} | [{delta['ci'][0]:.3f}, {delta['ci'][1]:.3f}] |")
+    lines += [""]
     with open(path, "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines))
 
