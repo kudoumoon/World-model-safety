@@ -41,6 +41,8 @@ The v3.7 fixed-horizon closed-loop evaluation is documented in [`reports/v3_clos
 
 The v3.8 multi-step closed-loop extension is documented in [`reports/v3_closed_loop_long/v3_closed_loop_report.md`](reports/v3_closed_loop_long/v3_closed_loop_report.md). Four fixed-horizon decisions expose stale-evidence accumulation and include collision-per-progress. The evidence monitor retains progress with zero collisions at lower forward coverage, while the learned history controller still needs a stale-evidence abstention trigger.
 
+The v3.9 strict surgery evaluation is documented in [`reports/v3_strict_surgery/v3_surgery_closure.md`](reports/v3_strict_surgery/v3_surgery_closure.md). It adds bidirectional ±1 event-window swaps and hidden-norm checks. Direction ablation changes the safety ranking, while event-local swaps retain much of the gap, indicating distributed recurrent safety context and motivating an explicit evidence-age abstention policy.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

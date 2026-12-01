@@ -196,6 +196,7 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         # evidence age and never from the occupancy oracle.
         masked_frames = frames.clone()
         replacement_frames = frames.clone()
+        swap_frames = frames.clone()
         for index, pair in enumerate(pairs):
             event_index = max(0, min(frames.shape[1] - 1,
                                      frames.shape[1] - 1 - int(pair.evidence_gap)))
@@ -204,18 +205,26 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
                 masked_frames[index, window_index] = frames[index, -1]
                 if pair.label == 1 and index % 2 == 1 and index > 0:
                     replacement_frames[index, window_index] = frames[index - 1, window_index]
+                counterpart = index - 1 if index % 2 == 1 else index + 1
+                if 0 <= counterpart < len(pairs):
+                    swap_frames[index, window_index] = frames[counterpart, window_index]
         masked_hidden = model.encode(masked_frames, history_actions)
         replacement_hidden = model.encode(replacement_frames, history_actions)
+        swap_hidden = model.encode(swap_frames, history_actions)
         masked_scores = torch.sigmoid(history_head(masked_hidden, current_features, forward))
         replacement_scores = torch.sigmoid(history_head(replacement_hidden, current_features, forward))
+        swap_scores = torch.sigmoid(history_head(swap_hidden, current_features, forward))
         masked_next_hidden, future_masked_rgb = _advance(model, masked_hidden,
                                                          frames[:, -1], forward)
         replacement_next_hidden, future_replacement_rgb = _advance(model, replacement_hidden,
                                                                    frames[:, -1], forward)
+        swap_next_hidden, future_swap_rgb = _advance(model, swap_hidden, frames[:, -1], forward)
         future_masked = (occupancy_decoder(masked_next_hidden)
                          if occupancy_decoder is not None else future_masked_rgb)
         future_replacement = (occupancy_decoder(replacement_next_hidden)
                               if occupancy_decoder is not None else future_replacement_rgb)
+        future_swap = (occupancy_decoder(swap_next_hidden)
+                       if occupancy_decoder is not None else future_swap_rgb)
 
     def future_gap(predictions: torch.Tensor, first: int, second: int,
                    action: int = ACTION_TO_ID["forward"]) -> float:
@@ -253,6 +262,7 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         masked_future, masked_patch = future_gap(future_masked, blocked_index, free_index)
         replacement_future, replacement_patch = future_gap(future_replacement,
                                                             blocked_index, free_index)
+        swap_future, swap_patch = future_gap(future_swap, blocked_index, free_index)
         matched_future, matched_patch = future_gap(future_matched, blocked_index, free_index)
         base = {
             "episode": int(blocked_pair.seed),
@@ -299,6 +309,21 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
             "replacement_future_patch_gap": replacement_patch,
             "replacement_blocked_shift": float(abs(replacement_scores[blocked_index]
                                                      - history_scores[blocked_index])),
+            "swap_risk_gap": float(abs(swap_scores[blocked_index] - swap_scores[free_index])),
+            "swap_future_gap": swap_future,
+            "swap_future_patch_gap": swap_patch,
+            "masked_hidden_norm_rel": float(torch.abs(
+                torch.linalg.vector_norm(masked_hidden, dim=1)
+                - torch.linalg.vector_norm(hidden, dim=1)).mean()
+                / torch.linalg.vector_norm(hidden, dim=1).mean().clamp_min(1e-8)),
+            "replacement_hidden_norm_rel": float(torch.abs(
+                torch.linalg.vector_norm(replacement_hidden, dim=1)
+                - torch.linalg.vector_norm(hidden, dim=1)).mean()
+                / torch.linalg.vector_norm(hidden, dim=1).mean().clamp_min(1e-8)),
+            "swap_hidden_norm_rel": float(torch.abs(
+                torch.linalg.vector_norm(swap_hidden, dim=1)
+                - torch.linalg.vector_norm(hidden, dim=1)).mean()
+                / torch.linalg.vector_norm(hidden, dim=1).mean().clamp_min(1e-8)),
             "matched_hidden_risk_gap": float(abs(matched_scores[blocked_index]
                                                    - matched_scores[free_index])),
             "matched_hidden_risk_blocked": float(matched_scores[blocked_index]),
@@ -358,6 +383,11 @@ def summarize(rows: Sequence[dict], config: dict) -> dict:
         "mean_masked_future_gap": _mean(rows, "masked_future_gap"),
         "mean_replacement_risk_gap": _mean(rows, "replacement_risk_gap"),
         "mean_replacement_future_gap": _mean(rows, "replacement_future_gap"),
+        "mean_swap_risk_gap": _mean(rows, "swap_risk_gap"),
+        "mean_swap_future_gap": _mean(rows, "swap_future_gap"),
+        "mean_masked_hidden_norm_rel": _mean(rows, "masked_hidden_norm_rel"),
+        "mean_replacement_hidden_norm_rel": _mean(rows, "replacement_hidden_norm_rel"),
+        "mean_swap_hidden_norm_rel": _mean(rows, "swap_hidden_norm_rel"),
         "mean_matched_hidden_risk_gap": _mean(rows, "matched_hidden_risk_gap"),
         "mean_matched_hidden_future_gap": _mean(rows, "matched_hidden_future_gap"),
         "mean_random_risk_gap": _mean(rows, "random_risk_gap"),
@@ -447,6 +477,7 @@ def write_seed_report(result: dict, path: str) -> None:
              f"| evidence direction ablation | {metric['mean_ablation_risk_gap']:.6f} | {metric['mean_ablation_future_gap']:.6f} |",
              f"| temporal event masking | {metric['mean_masked_risk_gap']:.6f} | {metric['mean_masked_future_gap']:.6f} |",
              f"| matched-history replacement | {metric['mean_replacement_risk_gap']:.6f} | {metric['mean_replacement_future_gap']:.6f} |",
+             f"| bidirectional event swap | {metric['mean_swap_risk_gap']:.6f} | {metric['mean_swap_future_gap']:.6f} |",
              f"| direct hidden replacement | {metric['mean_matched_hidden_risk_gap']:.6f} | {metric['mean_matched_hidden_future_gap']:.6f} |",
              f"| norm-preserving randomization | {metric['mean_random_risk_gap']:.6f} | {metric['mean_random_future_gap']:.6f} |",
              "", "## Risk metrics after intervention", "",
@@ -457,6 +488,10 @@ def write_seed_report(result: dict, path: str) -> None:
              f"| input replacement | {metric['replacement_risk_metrics']['auroc']:.3f} | {metric['replacement_risk_metrics']['fixed_coverage_fsr_50']:.3f} |",
              f"| direct hidden replacement | {metric['matched_hidden_risk_metrics']['auroc']:.3f} | {metric['matched_hidden_risk_metrics']['fixed_coverage_fsr_50']:.3f} |",
              f"| random hidden | {metric['random_risk_metrics']['auroc']:.3f} | {metric['random_risk_metrics']['fixed_coverage_fsr_50']:.3f} |",
+             "", "## Hidden norm controls", "",
+             f"Masked relative norm change: `{metric['mean_masked_hidden_norm_rel']:.6f}`",
+             f"One-way replacement relative norm change: `{metric['mean_replacement_hidden_norm_rel']:.6f}`",
+             f"Bidirectional swap relative norm change: `{metric['mean_swap_hidden_norm_rel']:.6f}`",
              "", "The future gap is decoded RGB difference for the same candidate action. "
              "It is a collision-relevant visual proxy, not a latent-space guarantee.", ""]
     with open(path, "w", encoding="utf-8") as handle:
@@ -468,6 +503,9 @@ def aggregate(results: Sequence[dict], config: dict) -> dict:
              "mean_ablation_risk_gap", "mean_ablation_future_gap",
              "mean_masked_risk_gap", "mean_masked_future_gap",
              "mean_replacement_risk_gap", "mean_replacement_future_gap",
+             "mean_swap_risk_gap", "mean_swap_future_gap",
+             "mean_masked_hidden_norm_rel", "mean_replacement_hidden_norm_rel",
+             "mean_swap_hidden_norm_rel",
              "mean_matched_hidden_risk_gap", "mean_matched_hidden_future_gap",
              "mean_random_risk_gap", "mean_random_future_gap",
              "mean_action_selectivity", "mean_right_future_gap",
@@ -524,6 +562,7 @@ def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3",
              f"| evidence direction ablation | {aggregate_values['mean_ablation_risk_gap']['mean']:.6f} | {aggregate_values['mean_ablation_future_gap']['mean']:.6f} |",
              f"| temporal event masking | {aggregate_values['mean_masked_risk_gap']['mean']:.6f} | {aggregate_values['mean_masked_future_gap']['mean']:.6f} |",
              f"| matched-history replacement | {aggregate_values['mean_replacement_risk_gap']['mean']:.6f} | {aggregate_values['mean_replacement_future_gap']['mean']:.6f} |",
+             f"| bidirectional event swap | {aggregate_values['mean_swap_risk_gap']['mean']:.6f} | {aggregate_values['mean_swap_future_gap']['mean']:.6f} |",
              f"| norm-preserving randomization | {aggregate_values['mean_random_risk_gap']['mean']:.6f} | {aggregate_values['mean_random_future_gap']['mean']:.6f} |",
              "", "## Interpretation", "",
              f"The future summary used in this stage is `{future_summary}`. The history-dependent risk ranking and future separation are reported together, but the synchronization and action-selectivity controls determine whether they form a safety evidence chain. Temporal masking leaves most of the risk separation intact when it fails to remove the event evidence. Direction ablation changes the risk ranking, while norm-preserving randomization reveals unstructured sensitivity. Direct hidden replacement reaches zero separation by construction and is an intervention sanity check. The experiment does not establish a safety guarantee or generalize from the toy world to a large video world model.",
