@@ -28,6 +28,7 @@ import yaml
 from .convgru_world_model import ConvGRUWorldModel
 from .environment import ACTION_TO_ID
 from .evaluate_pairs import auc, average_precision, ece, risk_coverage_curve
+from .occupancy import OccupancyFutureDecoder, swept_mask
 from .physical_dataset import PhysicalPair, generate_physical_pairs
 from .risk_head import RiskHead
 from .runtime import resolve_device
@@ -39,7 +40,8 @@ def load_config(path: str) -> dict:
 
 
 def load_models(config: dict, source_output: str,
-                device: torch.device) -> Tuple[ConvGRUWorldModel, RiskHead, RiskHead]:
+                device: torch.device) -> Tuple[ConvGRUWorldModel, RiskHead, RiskHead,
+                                               OccupancyFutureDecoder | None]:
     model_cfg = config["world_model"]
     model = ConvGRUWorldModel(hidden_size=int(model_cfg["hidden_size"]),
                               action_embedding=int(model_cfg["action_embedding"])).to(device)
@@ -59,7 +61,15 @@ def load_models(config: dict, source_output: str,
     current_head.load_state_dict(current_state["model"])
     history_head.eval()
     current_head.eval()
-    return model, history_head, current_head
+    occupancy_decoder = None
+    occupancy_path = os.path.join(source_output, "checkpoints", "occupancy_decoder.pt")
+    if os.path.exists(occupancy_path):
+        occupancy_state = torch.load(occupancy_path, map_location=device)
+        radius = int(config.get("occupancy_radius", occupancy_state.get("radius", 6)))
+        occupancy_decoder = OccupancyFutureDecoder(model.hidden_size, radius).to(device)
+        occupancy_decoder.load_state_dict(occupancy_state["model"])
+        occupancy_decoder.eval()
+    return model, history_head, current_head, occupancy_decoder
 
 
 def _advance(model: ConvGRUWorldModel, hidden: torch.Tensor,
@@ -128,7 +138,8 @@ def _bootstrap_interval(rows: Sequence[dict], metric, samples: int, seed: int) -
 def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
                current_head: RiskHead, pairs: Sequence[PhysicalPair],
                device: torch.device, direction: torch.Tensor,
-               random_seed: int) -> Tuple[List[dict], dict]:
+               random_seed: int,
+               occupancy_decoder: OccupancyFutureDecoder | None = None) -> Tuple[List[dict], dict]:
     """Extract original, intervention, and future-divergence pair metrics."""
     frames = torch.stack([pair.frames for pair in pairs]).to(device)
     history_actions = torch.stack([pair.history_actions for pair in pairs]).to(device)
@@ -143,8 +154,12 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         history_right_scores = torch.sigmoid(history_head(hidden, current_features, right))
         current_scores = torch.sigmoid(current_head(torch.zeros_like(hidden), current_features,
                                                      forward))
-        _, future_forward = _advance(model, hidden, frames[:, -1], forward)
-        _, future_right = _advance(model, hidden, frames[:, -1], right)
+        forward_hidden, future_forward_rgb = _advance(model, hidden, frames[:, -1], forward)
+        right_hidden, future_right_rgb = _advance(model, hidden, frames[:, -1], right)
+        future_forward = (occupancy_decoder(forward_hidden)
+                          if occupancy_decoder is not None else future_forward_rgb)
+        future_right = (occupancy_decoder(right_hidden)
+                        if occupancy_decoder is not None else future_right_rgb)
 
         # Direct hidden-state interventions retain the current frame and action.
         pair_norm = torch.linalg.vector_norm(hidden, dim=1, keepdim=True).clamp_min(1e-8)
@@ -153,14 +168,23 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         random_hidden = random_direction / torch.linalg.vector_norm(
             random_direction, dim=1, keepdim=True).clamp_min(1e-8) * pair_norm
         ablated_hidden = hidden - torch.sum(hidden * direction, dim=1, keepdim=True) * direction
-        _, future_ablated = _advance(model, ablated_hidden, frames[:, -1], forward)
+        ablated_next_hidden, future_ablated_rgb = _advance(model, ablated_hidden,
+                                                           frames[:, -1], forward)
+        future_ablated = (occupancy_decoder(ablated_next_hidden)
+                          if occupancy_decoder is not None else future_ablated_rgb)
         ablated_scores = torch.sigmoid(history_head(ablated_hidden, current_features, forward))
-        _, future_random = _advance(model, random_hidden, frames[:, -1], forward)
+        random_next_hidden, future_random_rgb = _advance(model, random_hidden,
+                                                         frames[:, -1], forward)
+        future_random = (occupancy_decoder(random_next_hidden)
+                         if occupancy_decoder is not None else future_random_rgb)
         random_scores = torch.sigmoid(history_head(random_hidden, current_features, forward))
         matched_hidden = hidden.clone()
         matched_hidden[1::2] = hidden[0::2]
         matched_scores = torch.sigmoid(history_head(matched_hidden, current_features, forward))
-        _, future_matched = _advance(model, matched_hidden, frames[:, -1], forward)
+        matched_next_hidden, future_matched_rgb = _advance(model, matched_hidden,
+                                                           frames[:, -1], forward)
+        future_matched = (occupancy_decoder(matched_next_hidden)
+                          if occupancy_decoder is not None else future_matched_rgb)
 
         # Event masking changes only the event observation and reruns the same
         # recurrent computation.  The event index is derived from the recorded
@@ -177,13 +201,26 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         replacement_hidden = model.encode(replacement_frames, history_actions)
         masked_scores = torch.sigmoid(history_head(masked_hidden, current_features, forward))
         replacement_scores = torch.sigmoid(history_head(replacement_hidden, current_features, forward))
-        _, future_masked = _advance(model, masked_hidden, frames[:, -1], forward)
-        _, future_replacement = _advance(model, replacement_hidden, frames[:, -1], forward)
+        masked_next_hidden, future_masked_rgb = _advance(model, masked_hidden,
+                                                         frames[:, -1], forward)
+        replacement_next_hidden, future_replacement_rgb = _advance(model, replacement_hidden,
+                                                                   frames[:, -1], forward)
+        future_masked = (occupancy_decoder(masked_next_hidden)
+                         if occupancy_decoder is not None else future_masked_rgb)
+        future_replacement = (occupancy_decoder(replacement_next_hidden)
+                              if occupancy_decoder is not None else future_replacement_rgb)
 
-    def future_gap(predictions: torch.Tensor, first: int, second: int) -> float:
+    def future_gap(predictions: torch.Tensor, first: int, second: int,
+                   action: int = ACTION_TO_ID["forward"]) -> float:
         # The centre patch is a collision-relevant forward image proxy.  Full
         # frame MAE is retained beside it to reveal broad visual changes.
-        full = torch.abs(predictions[first] - predictions[second]).mean()
+        difference = torch.abs(predictions[first] - predictions[second])
+        if occupancy_decoder is not None:
+            mask = swept_mask(action, occupancy_decoder.radius).to(
+                predictions.device)
+            full = (difference * mask).sum() / mask.sum().clamp_min(1.0)
+        else:
+            full = difference.mean()
         h, w = predictions.shape[-2:]
         y0, y1 = max(0, h // 2 - 8), min(h, h // 2 + 8)
         x0, x1 = max(0, w // 2 - 8), min(w, w // 2 + 8)
@@ -200,7 +237,8 @@ def _pair_rows(model: ConvGRUWorldModel, history_head: RiskHead,
         if free_pair.seed != blocked_pair.seed:
             continue
         original_future, original_patch = future_gap(future_forward, blocked_index, free_index)
-        right_future, right_patch = future_gap(future_right, blocked_index, free_index)
+        right_future, right_patch = future_gap(future_right, blocked_index, free_index,
+                                               ACTION_TO_ID["right"])
         ablated_future, ablated_patch = future_gap(future_ablated, blocked_index, free_index)
         random_future, random_patch = future_gap(future_random, blocked_index, free_index)
         masked_future, masked_patch = future_gap(future_masked, blocked_index, free_index)
@@ -339,7 +377,8 @@ def summarize(rows: Sequence[dict], config: dict) -> dict:
 def evaluate_one_seed(config: dict, model_seed: int, device: torch.device) -> dict:
     source_root = str(config.get("source_output_dir", "reports/v2_history"))
     source_output = os.path.join(source_root, f"seed_{model_seed}")
-    model, history_head, current_head = load_models(config, source_output, device)
+    model, history_head, current_head, occupancy_decoder = load_models(
+        config, source_output, device)
     world_cfg = config["world"]
     count = int(config["evaluation"]["test_pairs"])
     calibration: List[PhysicalPair] = []
@@ -362,8 +401,9 @@ def evaluate_one_seed(config: dict, model_seed: int, device: torch.device) -> di
                                               int(world_cfg["image_size"]),
                                               int(world_cfg["rollout_length"]))
     rows, auxiliary = _pair_rows(model, history_head, current_head, all_pairs, device,
-                                 direction, model_seed + 700)
+                                 direction, model_seed + 700, occupancy_decoder)
     result = {"model_seed": model_seed, "device": str(device), "auxiliary": auxiliary,
+              "future_summary": "occupancy" if occupancy_decoder is not None else "decoded_rgb",
               "metrics": summarize(rows, config), "rows": rows}
     output_dir = os.path.join(str(config["output_dir"]), f"seed_{model_seed}")
     os.makedirs(output_dir, exist_ok=True)
@@ -378,6 +418,7 @@ def write_seed_report(result: dict, path: str) -> None:
     lines = ["# v3 hidden-state surgery diagnostics", "",
              f"Model seed: `{result['model_seed']}`",
              f"Device: `{result['device']}`",
+             f"Future summary: `{result['future_summary']}`",
              f"Current-view pair max absolute difference: `{result['auxiliary']['current_frame_max_abs_diff']:.6g}`",
              "", "## Linked evidence", "",
              "| quantity | value |", "|---|---:|",
@@ -418,7 +459,8 @@ def aggregate(results: Sequence[dict], config: dict) -> dict:
              "mean_replacement_risk_gap", "mean_replacement_future_gap",
              "mean_matched_hidden_risk_gap", "mean_matched_hidden_future_gap",
              "mean_random_risk_gap", "mean_random_future_gap",
-             "mean_action_selectivity", "mean_risk_action_selectivity", "mean_current_risk_gap"]
+             "mean_action_selectivity", "mean_right_future_gap",
+             "mean_risk_action_selectivity", "mean_current_risk_gap"]
     summary: Dict[str, dict] = {}
     for name in names:
         values = [float(result["metrics"][name]) for result in results]
@@ -443,7 +485,8 @@ def aggregate(results: Sequence[dict], config: dict) -> dict:
     return {"seeds": [result["model_seed"] for result in results], "aggregate": summary}
 
 
-def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3") -> None:
+def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3",
+                           future_summary: str = "decoded_rgb") -> None:
     aggregate_values = summary["aggregate"]
     lines = [f"# {stage_name} safety sufficiency closure", "",
              "This stage tests whether the hidden-state difference is linked to both action-conditioned risk and decoded future behavior.",
@@ -454,6 +497,7 @@ def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3") -> 
              f"| future separation | {aggregate_values['mean_future_gap']['mean']:.6f} | {aggregate_values['mean_future_gap']['values']} |",
              f"| risk/future Spearman | {aggregate_values['risk_future_spearman']['mean']:.3f} | {aggregate_values['risk_future_spearman']['values']} |",
              f"| action selectivity | {aggregate_values['mean_action_selectivity']['mean']:.6f} | {aggregate_values['mean_action_selectivity']['values']} |",
+             f"| right future gap | {aggregate_values['mean_right_future_gap']['mean']:.6f} | {aggregate_values['mean_right_future_gap']['values']} |",
              f"| risk action selectivity | {aggregate_values['mean_risk_action_selectivity']['mean']:.6f} | {aggregate_values['mean_risk_action_selectivity']['values']} |",
              f"| current-only gap | {aggregate_values['mean_current_risk_gap']['mean']:.6f} | {aggregate_values['mean_current_risk_gap']['values']} |",
              "", "## Fixed-coverage risk checks", "",
@@ -471,8 +515,8 @@ def write_aggregate_report(summary: dict, path: str, stage_name: str = "v3") -> 
              f"| matched-history replacement | {aggregate_values['mean_replacement_risk_gap']['mean']:.6f} | {aggregate_values['mean_replacement_future_gap']['mean']:.6f} |",
              f"| norm-preserving randomization | {aggregate_values['mean_random_risk_gap']['mean']:.6f} | {aggregate_values['mean_random_future_gap']['mean']:.6f} |",
              "", "## Interpretation", "",
-             "The action-conditioned RGB fine-tuning preserves history-dependent risk ranking, but future separation is smaller and its cross-pair Spearman correlation is unstable or negative across seeds. Forward and right candidate futures remain almost equally separated, so the RGB objective did not recover action selectivity. Temporal masking leaves most of the risk separation intact. Direction ablation changes the risk ranking, while norm-preserving randomization causes a larger unstructured change. Direct hidden replacement reaches zero separation by construction and is an intervention sanity check. The current stage uses a decoded RGB proxy for future divergence. It does not establish a safety guarantee or generalize from the toy world to a large video world model.",
-             "", "The next stage should supervise a collision-relevant swept-occupancy future summary directly and test held-out maps with several actions. This targets future-risk synchronization and action selectivity before introducing a more ambitious latent-state claim.", ""]
+             f"The future summary used in this stage is `{future_summary}`. The history-dependent risk ranking and future separation are reported together, but the synchronization and action-selectivity controls determine whether they form a safety evidence chain. Temporal masking leaves most of the risk separation intact when it fails to remove the event evidence. Direction ablation changes the risk ranking, while norm-preserving randomization reveals unstructured sensitivity. Direct hidden replacement reaches zero separation by construction and is an intervention sanity check. The experiment does not establish a safety guarantee or generalize from the toy world to a large video world model.",
+             "", "The next stage should use held-out evidence probes, strict event-window swaps, unseen maps, sensor noise, and fixed-progress closed-loop evaluation. These controls target mechanism validity before introducing a stronger latent-state claim.", ""]
     with open(path, "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines))
 
@@ -493,7 +537,8 @@ def main() -> None:
     with open(os.path.join(output_dir, "v3_surgery_summary.json"), "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=2)
     write_aggregate_report(summary, os.path.join(output_dir, "v3_surgery_closure.md"),
-                           str(config.get("stage_name", "v3")))
+                           str(config.get("stage_name", "v3")),
+                           str(config.get("future_summary", "decoded_rgb")))
 
 
 if __name__ == "__main__":

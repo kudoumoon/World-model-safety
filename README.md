@@ -29,6 +29,8 @@ The first v3 diagnostic is documented in [`reports/v3_surgery/v3_surgery_closure
 
 The v3.2 action-conditioned future training is documented in [`reports/v3_action_conditioned_diagnostics/v3_surgery_closure.md`](reports/v3_action_conditioned_diagnostics/v3_surgery_closure.md). It fine-tunes the world model on all candidate-action RGB futures and trains the risk heads on all candidate actions. The action-conditioned RGB objective still fails the future-risk synchronization and action-selectivity controls, motivating a swept-occupancy future target.
 
+The v3.3 swept-occupancy experiment is documented in [`reports/v3_occupancy_diagnostics/v3_surgery_closure.md`](reports/v3_occupancy_diagnostics/v3_surgery_closure.md). It decodes a current-pose occupancy patch and evaluates candidate-action swept corridors. The occupancy target improves the interpretability of future divergence, while recurrent state differences still leak into unrelated actions, so this stage remains a No-Go for the full sufficiency claim.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
