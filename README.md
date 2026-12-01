@@ -25,6 +25,8 @@ The v2 history-aware validation is documented in [`reports/v2_history_closure.md
 
 The v3 concept specification is documented in [`reports/v3_concept_spec.md`](reports/v3_concept_spec.md). It defines action-conditioned safety sufficiency, hidden-state surgery, future divergence alignment, and controls for separating safety evidence from ordinary recurrent memory.
 
+The first v3 diagnostic is documented in [`reports/v3_surgery/v3_surgery_closure.md`](reports/v3_surgery/v3_surgery_closure.md). It reuses frozen v2 checkpoints, measures decoded future divergence, and applies evidence-direction ablation, temporal masking, matched-history replacement, and norm-preserving randomization. This stage is a No-Go for the full sufficiency claim because risk/future synchronization and action selectivity are not yet stable across seeds.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions
