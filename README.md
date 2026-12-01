@@ -1,0 +1,35 @@
+# Action-Conditioned Safety Evidence Retention
+
+This repository contains a small, reproducible pilot for studying history-dependent false-safe decisions in an action-conditioned generative world model. It uses a procedurally generated 2-D occupancy world, a convolutional GRU next-frame predictor, a frozen-hidden-state risk head, and an observation-derived evidence monitor.
+
+The pilot is deliberately small. It tests whether the phenomenon can be reproduced under controlled current-view-matched blocked/free pairs before investing in a large video world model. It does not claim a safety guarantee or a result for LingBot-World, NoPeWorld, or real environments.
+
+To verify the selected backend, run `python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'cpu')"`. The pilot uses `device: auto` and prints the resolved device for every stage. A CUDA build of PyTorch and a working NVIDIA driver are required for GPU execution.
+
+## Quick start
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+bash scripts/run_pilot.sh
+```
+
+If PyTorch is installed in a separate environment, set `PYTHON`, for example `PYTHON=/home/kudoumoon/yes/envs/d2l-zh/bin/python bash scripts/run_pilot.sh`.
+
+The script trains the toy world model and risk heads for each configured seed, evaluates paired episodes, evaluates a short closed-loop intervention, and writes an aggregate `reports/pilot_report.md` plus per-seed JSON artifacts under `reports/seed_<seed>/`.
+
+The v1 experiment-to-review closure is documented in [`reports/v1_closure.md`](reports/v1_closure.md). It records the evidence supported by this pilot, the reviewer-style score, and the acceptance criteria for the next toy-world stage.
+
+The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
+
+## Experiment conditions
+
+The pair evaluator reports current-frame-only, full-history ConvGRU, truncated history, recency-decay, keyframe retrieval, observation-derived support, action permutation, random-history, and random-hidden controls. The evidence monitor is evaluated at matched coverage and reports false-safe rate, risk-coverage AURC, AUROC, AUPRC, Brier score, ECE, collision rate, task progress, abstention, and latency.
+
+`environment.py` defines the independent occupancy world and collision labels. `renderer.py` renders a local RGB observation. `dataset.py` creates fixed-layout train/validation/test pair episodes with identical current observations for blocked and free variants. `convgru_world_model.py` contains the next-frame model. `risk_head.py` consumes frozen hidden states. `evidence_monitor.py` builds support only from recorded observations and odometry.
+
+## Reproducibility boundary
+
+No large model weights or external datasets are downloaded. The physical collision label comes from the generated occupancy grid and is never given to the monitor at runtime. The oracle occupancy condition is reported only as an upper-bound reference.
+

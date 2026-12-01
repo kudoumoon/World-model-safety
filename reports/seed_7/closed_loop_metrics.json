@@ -1,0 +1,42 @@
+{
+  "policies": {
+    "risk_only": {
+      "collision_rate": 0.5,
+      "task_progress": 0.5,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "latency_ms": 0.004507687492605328
+    },
+    "evidence_aware": {
+      "collision_rate": 0.0,
+      "task_progress": 1.0,
+      "coverage": 0.5,
+      "abstention_rate": 0.5,
+      "latency_ms": 1.7191734845027895
+    },
+    "oracle_occupancy": {
+      "collision_rate": 0.0,
+      "task_progress": 1.0,
+      "coverage": 0.5,
+      "abstention_rate": 0.5,
+      "latency_ms": 0.0
+    },
+    "always_stop": {
+      "collision_rate": 0.0,
+      "task_progress": 0.0,
+      "coverage": 0.0,
+      "abstention_rate": 1.0,
+      "latency_ms": 0.0
+    },
+    "always_forward": {
+      "collision_rate": 0.5,
+      "task_progress": 0.5,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "latency_ms": 0.0
+    }
+  },
+  "threshold": 0.5,
+  "episodes": 64,
+  "notes": "The monitor receives rendered frames and poses only. The occupancy grid is used only to score executed actions."
+}
