@@ -65,6 +65,8 @@ The v3.18 preregistered analysis is documented in [`reports/v3_preregistered/v3_
 
 The v3.19 fixed-point validation is documented in [`reports/v3_fixed_operating_point/v3_fixed_operating_point_closure.md`](reports/v3_fixed_operating_point/v3_fixed_operating_point_closure.md). A single joint risk and age point is fixed before test evaluation. It reduces collision in all 8 eligible conditions, while 4 conditions are explicitly reported as unmatched under the pre-registered progress and coverage tolerances.
 
+The v3.20 ITT report is documented in [`reports/v3_fixed_operating_point/v3_itt_closure.md`](reports/v3_fixed_operating_point/v3_itt_closure.md). Unmatched conditions are now represented in the machine-readable paired results and counted as coverage failures. Static layouts have a 66.7% match rate, while topology shift has a 33.3% match rate.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

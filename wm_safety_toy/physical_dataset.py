@@ -46,7 +46,7 @@ def make_physical_pair(seed: int, blocked: bool, mode: str = "recent",
         raise ValueError("v2 physical pair construction currently expects sequence_length=64")
     world = GridWorld.paired(blocked, seed, view_radius, image_size,
                              layout_variant=layout_variant)
-    offsets = {3: (2, -1), 4: (-2, 1), 5: (0, 0)}
+    offsets = {3: (2, -1), 4: (-2, 1), 5: (0, 0), 6: (0, 0)}
     offset_x, offset_y = offsets.get(layout_variant, (0, 0))
     if layout_variant == 5:
         detour_pose = Pose(14, 23, 1)

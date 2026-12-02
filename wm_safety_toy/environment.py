@@ -101,6 +101,11 @@ class GridWorld:
         target = (current[0] + direction_x * 6, current[1] + direction_y * 6)
         event = (current[0] + direction_x * 5, current[1] + direction_y * 5)
         grid[event[1]][event[0]] = False
+        if layout_variant == 6:
+            # A held-out side wall changes historical topology without entering
+            # the forward collision corridor or the final current view.
+            for y in range(10, 15):
+                grid[y][16] = True
         if blocked:
             # All layouts keep the current view identical. The variants alter
             # the historical obstacle geometry and provide held-out maps.

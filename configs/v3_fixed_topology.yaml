@@ -1,0 +1,32 @@
+seed: 7
+seeds: [7, 17, 27]
+device: auto
+num_threads: 2
+source_output_dir: reports/v3_gated_models
+output_dir: reports/v3_fixed_topology
+world:
+  width: 30
+  height: 30
+  view_radius: 5
+  image_size: 32
+  collision_horizon: 6
+  rollout_length: 64
+world_model:
+  hidden_size: 128
+  action_embedding: 16
+evaluation:
+  calibration_pairs: 16
+  calibration_dwells: [0, 14, 28, 42]
+  test_pairs: 12
+  decision_steps: 3
+  stale_dwells: [0, 14, 28, 42]
+  layout_variants: [6]
+  noise_stds: [0.0, 0.05]
+  risk_coverages: [0.50]
+  age_quantiles: [0.25, 0.50]
+  fixed_joint_operating_point:
+    risk_quantile: 0.50
+    age_quantile: 0.25
+  match_coverage_tolerance: 0.20
+  match_progress_tolerance: 0.10
+  bootstrap_samples: 1000

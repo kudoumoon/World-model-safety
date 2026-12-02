@@ -179,6 +179,13 @@ def evaluate(config: dict) -> dict:
                                     - reference_metrics["coverage"]) <= match_coverage
                         ]
                     if not eligible:
+                        paired_deltas.append({
+                            "condition": condition, "seed": int(model_seed),
+                            "reference": f"pure_age/q{age_q:g}",
+                            "matched": False,
+                            "match_coverage_tolerance": match_coverage,
+                            "match_progress_tolerance": match_progress,
+                        })
                         continue
                     candidate = min(
                         eligible,
@@ -193,6 +200,7 @@ def evaluate(config: dict) -> dict:
                         "condition": condition, "seed": int(model_seed),
                         "reference": f"pure_age/q{age_q:g}",
                         "candidate": f"joint_pure/q{risk_q:g}/age{joint_age_q:g}",
+                        "matched": True,
                         "reference_progress": reference_metrics["task_progress"],
                         "candidate_progress": joint_metrics["task_progress"],
                         "reference_coverage": reference_metrics["coverage"],
@@ -227,6 +235,9 @@ def write_report(result: dict, path: str) -> None:
                          f"{m['abstention_rate']:.3f} | {m['collision_per_progress']:.3f} | [{ci[0]:.3f}, {ci[1]:.3f}] |")
     lines += ["", "The table is an empirical Pareto surface. Matching coverage or progress must be done across rows with the same layout, noise, and seed.", "", "## Paired nearest operating points", "", "| condition | seed | reference | candidate | reference progress | candidate progress | reference coverage | candidate coverage | collision delta | CI |", "|---|---:|---|---|---:|---:|---:|---:|---:|---:|"]
     for entry in result.get("paired_deltas", []):
+        if not entry.get("matched", True):
+            lines.append(f"| {entry['condition']} | {entry['seed']} | {entry['reference']} | unmatched | — | — | — | — | — | — |")
+            continue
         delta = entry["collision_delta"]
         lines.append(f"| {entry['condition']} | {entry['seed']} | {entry['reference']} | {entry['candidate']} | "
                      f"{entry['reference_progress']:.3f} | {entry['candidate_progress']:.3f} | "
