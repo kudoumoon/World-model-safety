@@ -67,6 +67,10 @@ The v3.19 fixed-point validation is documented in [`reports/v3_fixed_operating_p
 
 The v3.20 ITT report is documented in [`reports/v3_fixed_operating_point/v3_itt_closure.md`](reports/v3_fixed_operating_point/v3_itt_closure.md). Unmatched conditions are now represented in the machine-readable paired results and counted as coverage failures. Static layouts have a 66.7% match rate, while topology shift has a 33.3% match rate.
 
+The v3.25 calibration-selection check is documented in [`reports/v3_fixed_operating_point/v3_calibration_selection.md`](reports/v3_fixed_operating_point/v3_calibration_selection.md). The joint point is selected from calibration episodes and verified before test evaluation. The selected point is risk quantile 0.50 and age quantile 0.25.
+
+The v3.25 frozen-point closure is documented in [`reports/v3_fixed_operating_point/v3.25_calibration_frozen_closure.md`](reports/v3_fixed_operating_point/v3.25_calibration_frozen_closure.md). Test-grid policy selection is removed while unmatched operating points remain visible in ITT results.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

@@ -66,6 +66,18 @@ def evaluate(config: dict) -> dict:
     os.makedirs(output_dir, exist_ok=True)
     risk_coverages = [float(v) for v in config["evaluation"]["risk_coverages"]]
     age_quantiles = [float(v) for v in config["evaluation"]["age_quantiles"]]
+    selection_file = config["evaluation"].get("calibration_selection_file")
+    if selection_file:
+        with open(str(selection_file), "r", encoding="utf-8") as handle:
+            selected_point = json.load(handle)["selected"]["point"]
+        selected_risk, selected_age = [float(value) for value in selected_point.split("/")]
+        fixed_point = config["evaluation"].get("fixed_joint_operating_point")
+        if fixed_point is None:
+            config["evaluation"]["fixed_joint_operating_point"] = {
+                "risk_quantile": selected_risk, "age_quantile": selected_age}
+        elif (float(fixed_point["risk_quantile"]) != selected_risk
+              or float(fixed_point["age_quantile"]) != selected_age):
+            raise ValueError("fixed joint point disagrees with calibration selection")
     policies: Dict[str, List[dict]] = defaultdict(list)
     paired_deltas: List[dict] = []
     for model_seed in config["seeds"]:

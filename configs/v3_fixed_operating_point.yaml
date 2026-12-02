@@ -27,6 +27,7 @@ evaluation:
   fixed_joint_operating_point:
     risk_quantile: 0.50
     age_quantile: 0.25
+  calibration_selection_file: reports/v3_fixed_operating_point/calibration_operating_point.json
   match_coverage_tolerance: 0.20
   match_progress_tolerance: 0.10
   bootstrap_samples: 1000
