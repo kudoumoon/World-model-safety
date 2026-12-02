@@ -1,4 +1,4 @@
-# v3.17 orthogonal safety policy comparison
+# v3.21 topology-shift fixed operating-point policy comparison
 
 All policies use the same physically executed pairs. pure_risk uses hidden risk to forward or stop, pure_age uses only evidence age to forward or stop, support_only uses only observation-derived support to forward or stop, and joint_pure requires both age and hidden risk and stops otherwise.
 
