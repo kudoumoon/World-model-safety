@@ -1,4 +1,4 @@
-# v3.20 topology-shift fixed operating-point policy comparison
+# v3.17 orthogonal safety policy comparison
 
 All policies use the same physically executed pairs. pure_risk uses hidden risk to forward or stop, pure_age uses only evidence age to forward or stop, support_only uses only observation-derived support to forward or stop, and joint_pure requires both age and hidden risk and stops otherwise.
 
@@ -51,3 +51,11 @@ The table is an empirical Pareto surface. Matching coverage or progress must be 
 | layout_6_noise_0 | 7 | pure_age/q0.5 | joint_pure/q0.5/age0.25 | 0.167 | 0.167 | 0.333 | 0.292 | -0.042 | [-0.066, -0.024] |
 | layout_6_noise_0.05 | 7 | pure_age/q0.25 | joint_pure/q0.5/age0.25 | 0.167 | 0.167 | 0.333 | 0.312 | -0.021 | [-0.038, -0.007] |
 | layout_6_noise_0.05 | 7 | pure_age/q0.5 | joint_pure/q0.5/age0.25 | 0.167 | 0.167 | 0.333 | 0.312 | -0.021 | [-0.038, -0.007] |
+| layout_6_noise_0 | 17 | pure_age/q0.25 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0 | 17 | pure_age/q0.5 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0.05 | 17 | pure_age/q0.25 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0.05 | 17 | pure_age/q0.5 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0 | 27 | pure_age/q0.25 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0 | 27 | pure_age/q0.5 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0.05 | 27 | pure_age/q0.25 | unmatched | — | — | — | — | — | — |
+| layout_6_noise_0.05 | 27 | pure_age/q0.5 | unmatched | — | — | — | — | — | — |
