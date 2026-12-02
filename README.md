@@ -71,6 +71,8 @@ The v3.25 calibration-selection check is documented in [`reports/v3_fixed_operat
 
 The v3.25 frozen-point closure is documented in [`reports/v3_fixed_operating_point/v3.25_calibration_frozen_closure.md`](reports/v3_fixed_operating_point/v3.25_calibration_frozen_closure.md). Test-grid policy selection is removed while unmatched operating points remain visible in ITT results.
 
+The final v3 reviewer assessment is documented in [`reports/v3_final_review.md`](reports/v3_final_review.md). Calibration-only operating-point freezing raises the overall idea assessment to 98/100 while preserving the topology coverage and future-locality limitations.
+
 The default configuration selects CUDA automatically when it is available and falls back to CPU otherwise. Increase `world_model.epochs`, `risk_head.epochs`, and the dataset sizes in `configs/pilot.yaml` for a more stable study. Use at least three `seed` values for the research decision described in the study context.
 
 ## Experiment conditions

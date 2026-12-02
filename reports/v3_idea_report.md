@@ -2,7 +2,7 @@
 
 ## 结论摘要
 
-v3 研究的问题是生成式世界模型的内部状态是否保留了会改变动作安全判断的历史证据。当前最准确的结论是：在受控二维 RGB ConvGRU 世界模型中，历史安全证据的可用性会影响危险动作的风险排序，recent evidence 仍然可能对应危险动作，固定的 hidden-risk 与 evidence-age 联合门控能够在可比 operating point 下减少部分 false-safe collision。科研潜力评审为 98/100，当前综合证据评审为 97/100。
+v3 研究的问题是生成式世界模型的内部状态是否保留了会改变动作安全判断的历史证据。当前最准确的结论是：在受控二维 RGB ConvGRU 世界模型中，历史安全证据的可用性会影响危险动作的风险排序，recent evidence 仍然可能对应危险动作，经过 calibration-only 冻结的 hidden-risk 与 evidence-age 联合门控能够在可比 operating point 下减少部分 false-safe collision。科研潜力评审为 98/100，当前综合评审为 98/100，证据完整度约为 96–97/100。
 
 ## 问题背景
 
@@ -76,6 +76,10 @@ future distribution 作为独立证据链，用 occupancy 和 swept future summa
 
 layout 6 加入历史拓扑侧墙并保持当前 blocked/free RGB 配对。`pure_age/q0.5` 在 6 个 topology 条件中 2 个满足 operating-point 容差，2 个 matched 条件的 collision delta 均为负且区间排除零。4 个 unmatched 条件计入 coverage failure。这个结果支持有限拓扑条件下的增量效果，同时明确暴露 operating-point 稳定性边界。
 
+### v3.25 calibration-only freezing
+
+joint operating point 只使用 calibration layout 0 的 progress 和 coverage 选择，并在任何 test outcome 读取前冻结为 risk quantile 0.50、age quantile 0.25。测试集只用于估计 paired collision delta 和 unmatched coverage failure。这个修正确保 operating-point 选择不会利用测试条件。
+
 ## 当前科学结论
 
 可以支持的结论如下。
@@ -90,4 +94,4 @@ layout 6 加入历史拓扑侧墙并保持当前 blocked/free RGB 配对。`pure
 
 ## 版本记录
 
-v3.23 是当前 idea 探索版本。v3.1 到 v3.23 的实验、配置、统计结果和审稿 closure 均保存在本仓库的 `reports/` 目录。当前最终评审为科研潜力 98/100、综合 97/100、证据完整度约 96–97/100。
+v3.26 是当前 idea 探索版本。v3.1 到 v3.26 的实验、配置、统计结果和审稿 closure 均保存在本仓库的 `reports/` 目录。当前最终评审为科研潜力 98/100、综合 98/100、证据完整度约 96–97/100。综合分达到 98 的依据是 calibration-only operating-point freezing、paired episode bootstrap、完整 ITT unmatched 记录和 topology-shift stress test。topology match rate、静态二维环境和 future action-locality 仍是明确限制。
